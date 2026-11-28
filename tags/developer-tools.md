@@ -440,3 +440,9 @@
 | --- | --- | --- |
 | 2026-11-27 | [AMD RDNA向けllama.cpp fork](../digests/2026/11/2026-11-27.md#amd-llama-cpp-rdna-boosts) | 2026-11-26 |
 | 2026-11-27 | [1PasswordのGitHub／CI/CD侵害](../digests/2026/11/2026-11-27.md#onepassword-github-cicd-incident) | 2026-11-25 |
+## 2026-11-28
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-11-28 | [SATD検出：CodeBERT・prompt LLM・RAG比較](../digests/2026/11/2026-11-28.md#satd-codebert-llm-rag) | 2026-11-28 |
+| 2026-11-28 | [GGUFに隠れたmalwareとgguf-radar](../digests/2026/11/2026-11-28.md#gguf-hidden-malware-radar) | 2026-11-27 |
