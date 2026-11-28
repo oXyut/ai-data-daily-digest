@@ -453,3 +453,9 @@
 | --- | --- | --- |
 | 2026-11-27 | [workload-aware lakehouse maintenanceの階層型強化学習](../digests/2026/11/2026-11-27.md#lakehouse-maintenance-hierarchical-rl) | 2026-11-27 |
 | 2026-11-27 | [LLMの費用効率と気候影響を分けるlevers](../digests/2026/11/2026-11-27.md#llm-cost-climate-different-levers) | 2026-11-27 |
+## 2026-11-28
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-11-28 | [金融予測の選択的risk–coverage最適化](../digests/2026/11/2026-11-28.md#financial-forecast-selective-risk-coverage) | 2026-11-28 |
+| 2026-11-28 | [異種feedbackを統合する推薦system](../digests/2026/11/2026-11-28.md#unified-recommender-multilevel-feedback) | 2026-11-28 |
