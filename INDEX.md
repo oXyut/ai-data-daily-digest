@@ -6,6 +6,16 @@
 
 ### November
 
+[2026-11-28号](digests/2026/11/2026-11-28.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [SATD検出：CodeBERT・prompt LLM・RAG比較](digests/2026/11/2026-11-28.md#satd-codebert-llm-rag) | 2026-11-28 |
+| [金融予測の選択的risk–coverage最適化](digests/2026/11/2026-11-28.md#financial-forecast-selective-risk-coverage) | 2026-11-28 |
+| [異種feedbackを統合する推薦system](digests/2026/11/2026-11-28.md#unified-recommender-multilevel-feedback) | 2026-11-28 |
+| [DeepCrossAttentionの動的residual routing](digests/2026/11/2026-11-28.md#deepcrossattention-dynamic-residual-routing) | 2026-11-23 |
+| [GGUFに隠れたmalwareとgguf-radar](digests/2026/11/2026-11-28.md#gguf-hidden-malware-radar) | 2026-11-27 |
+
 [2026-11-27号](digests/2026/11/2026-11-27.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |
