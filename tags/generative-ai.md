@@ -504,3 +504,10 @@
 | 2026-11-27 | [FoxBrain v2.1：台湾向け繁体字LLM](../digests/2026/11/2026-11-27.md#foxbrain-v21-taiwan-llm) | 2026-11-27 |
 | 2026-11-27 | [LLMの費用効率と気候影響を分けるlevers](../digests/2026/11/2026-11-27.md#llm-cost-climate-different-levers) | 2026-11-27 |
 | 2026-11-27 | [AMD RDNA向けllama.cpp fork](../digests/2026/11/2026-11-27.md#amd-llama-cpp-rdna-boosts) | 2026-11-26 |
+## 2026-11-28
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-11-28 | [SATD検出：CodeBERT・prompt LLM・RAG比較](../digests/2026/11/2026-11-28.md#satd-codebert-llm-rag) | 2026-11-28 |
+| 2026-11-28 | [DeepCrossAttentionの動的residual routing](../digests/2026/11/2026-11-28.md#deepcrossattention-dynamic-residual-routing) | 2026-11-23 |
+| 2026-11-28 | [GGUFに隠れたmalwareとgguf-radar](../digests/2026/11/2026-11-28.md#gguf-hidden-malware-radar) | 2026-11-27 |
