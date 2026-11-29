@@ -511,3 +511,11 @@
 | 2026-11-28 | [SATD検出：CodeBERT・prompt LLM・RAG比較](../digests/2026/11/2026-11-28.md#satd-codebert-llm-rag) | 2026-11-28 |
 | 2026-11-28 | [DeepCrossAttentionの動的residual routing](../digests/2026/11/2026-11-28.md#deepcrossattention-dynamic-residual-routing) | 2026-11-23 |
 | 2026-11-28 | [GGUFに隠れたmalwareとgguf-radar](../digests/2026/11/2026-11-28.md#gguf-hidden-malware-radar) | 2026-11-27 |
+
+## 2026-11-29
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-11-29 | [次音高予測で現れる和声潜在表現](../digests/2026/11/2026-11-29.md#tonal-music-next-pitch-harmonic-latents) | 2026-11-29 |
+| 2026-11-29 | [Claude Codeのtask framing予備実験](../digests/2026/11/2026-11-29.md#claude-code-task-framing-study) | 2026-11（ページ表示。HN投稿は11/28） |
+| 2026-11-29 | [Convex Agent Skillのtrust boundary](../digests/2026/11/2026-11-29.md#convex-agent-skill-trust-boundary) | 2026-10-26（11/28更新） |
