@@ -459,3 +459,10 @@
 | --- | --- | --- |
 | 2026-11-28 | [金融予測の選択的risk–coverage最適化](../digests/2026/11/2026-11-28.md#financial-forecast-selective-risk-coverage) | 2026-11-28 |
 | 2026-11-28 | [異種feedbackを統合する推薦system](../digests/2026/11/2026-11-28.md#unified-recommender-multilevel-feedback) | 2026-11-28 |
+
+## 2026-11-29
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-11-29 | [既製杭のLightGBM＋conformal予測区間](../digests/2026/11/2026-11-29.md#precast-pile-lightgbm-conformal) | 2026-11-29 |
+| 2026-11-29 | [柑橘のhyperspectral品質推定](../digests/2026/11/2026-11-29.md#citrus-hyperspectral-sweetness-quality) | 2026-11-29 |
