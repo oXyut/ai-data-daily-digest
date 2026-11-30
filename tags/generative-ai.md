@@ -519,3 +519,10 @@
 | 2026-11-29 | [次音高予測で現れる和声潜在表現](../digests/2026/11/2026-11-29.md#tonal-music-next-pitch-harmonic-latents) | 2026-11-29 |
 | 2026-11-29 | [Claude Codeのtask framing予備実験](../digests/2026/11/2026-11-29.md#claude-code-task-framing-study) | 2026-11（ページ表示。HN投稿は11/28） |
 | 2026-11-29 | [Convex Agent Skillのtrust boundary](../digests/2026/11/2026-11-29.md#convex-agent-skill-trust-boundary) | 2026-10-26（11/28更新） |
+
+## 2026-11-30
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-11-30 | [AnthropicのAI-assisted EDK II脆弱性調査](../digests/2026/11/2026-11-30.md#anthropic-edk2-ai-firmware-cve) | 2026-11-30 |
+| 2026-11-30 | [TrojanMaxxing：VLM weightへのbackdoor注入](../digests/2026/11/2026-11-30.md#trojanmaxxing-vlm-backdoor) | 2026-11-20 |
