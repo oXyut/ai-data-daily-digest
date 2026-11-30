@@ -6,6 +6,16 @@
 
 ### November
 
+[2026-11-30号](digests/2026/11/2026-11-30.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [AnthropicのAI-assisted EDK II脆弱性調査](digests/2026/11/2026-11-30.md#anthropic-edk2-ai-firmware-cve) | 2026-11-30 |
+| [flexible電極のML多目的最適化](digests/2026/11/2026-11-30.md#flex-electronics-ml-reproducible-electrodes) | 2026-11-30 |
+| [機能性peptideのsimulation・ML screening](digests/2026/11/2026-11-30.md#amyloid-peptide-ml-screening) | 2026-11-30 |
+| [failoverを日常運用へ組み込む](digests/2026/11/2026-11-30.md#failover-normal-operations) | 2026-11-25 |
+| [TrojanMaxxing：VLM weightへのbackdoor注入](digests/2026/11/2026-11-30.md#trojanmaxxing-vlm-backdoor) | 2026-11-20 |
+
 [2026-11-29号](digests/2026/11/2026-11-29.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |
