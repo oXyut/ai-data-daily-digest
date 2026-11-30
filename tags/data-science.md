@@ -466,3 +466,10 @@
 | --- | --- | --- |
 | 2026-11-29 | [既製杭のLightGBM＋conformal予測区間](../digests/2026/11/2026-11-29.md#precast-pile-lightgbm-conformal) | 2026-11-29 |
 | 2026-11-29 | [柑橘のhyperspectral品質推定](../digests/2026/11/2026-11-29.md#citrus-hyperspectral-sweetness-quality) | 2026-11-29 |
+
+## 2026-11-30
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-11-30 | [flexible電極のML多目的最適化](../digests/2026/11/2026-11-30.md#flex-electronics-ml-reproducible-electrodes) | 2026-11-30 |
+| 2026-11-30 | [機能性peptideのsimulation・ML screening](../digests/2026/11/2026-11-30.md#amyloid-peptide-ml-screening) | 2026-11-30 |
