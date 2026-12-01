@@ -526,3 +526,12 @@
 | --- | --- | --- |
 | 2026-11-30 | [AnthropicのAI-assisted EDK II脆弱性調査](../digests/2026/11/2026-11-30.md#anthropic-edk2-ai-firmware-cve) | 2026-11-30 |
 | 2026-11-30 | [TrojanMaxxing：VLM weightへのbackdoor注入](../digests/2026/11/2026-11-30.md#trojanmaxxing-vlm-backdoor) | 2026-11-20 |
+
+
+## 2026-12-01
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-01 | [Amazon Ergo：open-weight agent model](../digests/2026/12/2026-12-01.md#amazon-ergo-open-weights-agent-model) | 2026-12-01 |
+| 2026-12-01 | [Google Antigravityの科学文献dataset抽出・引用検証](../digests/2026/12/2026-12-01.md#google-antigravity-scientific-literature) | 2026-12-01 |
+| 2026-12-01 | [agent harnessのvisual guide](../digests/2026/12/2026-12-01.md#agent-harnesses-visual-guide) | 2026-11-30 |
