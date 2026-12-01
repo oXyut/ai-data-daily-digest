@@ -4,6 +4,20 @@
 
 ## 2026
 
+### December
+
+[2026-12-01号](digests/2026/12/2026-12-01.md) — AIニュース2件、事業向け2件、最近の話題のIT記事3件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [Amazon Ergo：open-weight agent model](digests/2026/12/2026-12-01.md#amazon-ergo-open-weights-agent-model) | 2026-12-01 |
+| [Google Antigravityの科学文献dataset抽出・引用検証](digests/2026/12/2026-12-01.md#google-antigravity-scientific-literature) | 2026-12-01 |
+| [modular建築のgradient boosting cost予測](digests/2026/12/2026-12-01.md#modular-building-xai-cost-prediction) | 2026-12-01 |
+| [alcohol-free飲料のML flavor設計](digests/2026/12/2026-12-01.md#alcohol-free-beverage-ml-flavor) | 2026-12-01 |
+| [agent harnessのvisual guide](digests/2026/12/2026-12-01.md#agent-harnesses-visual-guide) | 2026-11-30 |
+| [Linux cgroupのTCP throttling調査](digests/2026/12/2026-12-01.md#linux-cgroup-tcp-throttling) | 2026-11-25 |
+| [Rust製NVIDIA kernel driver nvdriver](digests/2026/12/2026-12-01.md#nvdriver-rust-nvidia-kernel) | 2026-11-29 |
+
 ### November
 
 [2026-11-30号](digests/2026/11/2026-11-30.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
