@@ -479,3 +479,11 @@
 | --- | --- | --- |
 | 2026-11-30 | [flexible電極のML多目的最適化](../digests/2026/11/2026-11-30.md#flex-electronics-ml-reproducible-electrodes) | 2026-11-30 |
 | 2026-11-30 | [機能性peptideのsimulation・ML screening](../digests/2026/11/2026-11-30.md#amyloid-peptide-ml-screening) | 2026-11-30 |
+
+
+## 2026-12-01
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-01 | [modular建築のgradient boosting cost予測](../digests/2026/12/2026-12-01.md#modular-building-xai-cost-prediction) | 2026-12-01 |
+| 2026-12-01 | [alcohol-free飲料のML flavor設計](../digests/2026/12/2026-12-01.md#alcohol-free-beverage-ml-flavor) | 2026-12-01 |
