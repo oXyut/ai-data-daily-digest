@@ -481,3 +481,10 @@
 | --- | --- | --- |
 | 2026-12-01 | [modular建築のgradient boosting cost予測](../digests/2026/12/2026-12-01.md#modular-building-xai-cost-prediction) | 2026-12-01 |
 | 2026-12-01 | [alcohol-free飲料のML flavor設計](../digests/2026/12/2026-12-01.md#alcohol-free-beverage-ml-flavor) | 2026-12-01 |
+
+## 2026-12-02
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-02 | [ORacle：術中生理foundation model](../digests/2026/12/2026-12-02.md#oracle-intraoperative-foundation-model) | 2026-12-02 |
+| 2026-12-02 | [Saudi沿岸建設のcost overrun予測](../digests/2026/12/2026-12-02.md#saudi-coastal-cost-overrun-ml) | 2026-12-02 |
