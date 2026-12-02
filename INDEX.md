@@ -6,6 +6,18 @@
 
 ### December
 
+[2026-12-02号](digests/2026/12/2026-12-02.md) — AIニュース2件、事業向け2件、最近の話題のIT記事3件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [Qoder QBot：cloud AI team](digests/2026/12/2026-12-02.md#qoder-qbot-cloud-ai-team) | 2026-12-02 |
+| [意思決定に効く不確実性をPCEで帰属](digests/2026/12/2026-12-02.md#decision-relevant-uncertainty-pce) | 2026-12-02 |
+| [ORacle：術中生理foundation model](digests/2026/12/2026-12-02.md#oracle-intraoperative-foundation-model) | 2026-12-02 |
+| [Saudi沿岸建設のcost overrun予測](digests/2026/12/2026-12-02.md#saudi-coastal-cost-overrun-ml) | 2026-12-02 |
+| [ty 1.0：高速Python type checker](digests/2026/12/2026-12-02.md#ty-1-fast-python-type-checker) | 2026-12-01 |
+| [Hetzner Inference API](digests/2026/12/2026-12-02.md#hetzner-inference-api) | 2026-12-01 |
+| [code-driven AI illustrations](digests/2026/12/2026-12-02.md#code-driven-ai-illustrations) | 2026-11-28（newsletter再掲 2026-12-02） |
+
 [2026-12-01号](digests/2026/12/2026-12-01.md) — AIニュース2件、事業向け2件、最近の話題のIT記事3件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |
