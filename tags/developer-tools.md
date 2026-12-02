@@ -472,3 +472,12 @@
 | 2026-12-01 | [agent harnessのvisual guide](../digests/2026/12/2026-12-01.md#agent-harnesses-visual-guide) | 2026-11-30 |
 | 2026-12-01 | [Linux cgroupのTCP throttling調査](../digests/2026/12/2026-12-01.md#linux-cgroup-tcp-throttling) | 2026-11-25 |
 | 2026-12-01 | [Rust製NVIDIA kernel driver nvdriver](../digests/2026/12/2026-12-01.md#nvdriver-rust-nvidia-kernel) | 2026-11-29 |
+
+## 2026-12-02
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-02 | [Qoder QBot：cloud AI team](../digests/2026/12/2026-12-02.md#qoder-qbot-cloud-ai-team) | 2026-12-02 |
+| 2026-12-02 | [ty 1.0：高速Python type checker](../digests/2026/12/2026-12-02.md#ty-1-fast-python-type-checker) | 2026-12-01 |
+| 2026-12-02 | [Hetzner Inference API](../digests/2026/12/2026-12-02.md#hetzner-inference-api) | 2026-12-01 |
+| 2026-12-02 | [code-driven AI illustrations](../digests/2026/12/2026-12-02.md#code-driven-ai-illustrations) | 2026-11-28（newsletter再掲 2026-12-02） |
