@@ -535,3 +535,12 @@
 | 2026-12-01 | [Amazon Ergo：open-weight agent model](../digests/2026/12/2026-12-01.md#amazon-ergo-open-weights-agent-model) | 2026-12-01 |
 | 2026-12-01 | [Google Antigravityの科学文献dataset抽出・引用検証](../digests/2026/12/2026-12-01.md#google-antigravity-scientific-literature) | 2026-12-01 |
 | 2026-12-01 | [agent harnessのvisual guide](../digests/2026/12/2026-12-01.md#agent-harnesses-visual-guide) | 2026-11-30 |
+
+## 2026-12-02
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-02 | [Qoder QBot：cloud AI team](../digests/2026/12/2026-12-02.md#qoder-qbot-cloud-ai-team) | 2026-12-02 |
+| 2026-12-02 | [意思決定に効く不確実性をPCEで帰属](../digests/2026/12/2026-12-02.md#decision-relevant-uncertainty-pce) | 2026-12-02 |
+| 2026-12-02 | [Hetzner Inference API](../digests/2026/12/2026-12-02.md#hetzner-inference-api) | 2026-12-01 |
+| 2026-12-02 | [code-driven AI illustrations](../digests/2026/12/2026-12-02.md#code-driven-ai-illustrations) | 2026-11-28（newsletter再掲 2026-12-02） |
