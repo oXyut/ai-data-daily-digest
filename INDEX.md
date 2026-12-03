@@ -6,6 +6,18 @@
 
 ### December
 
+[2026-12-03号](digests/2026/12/2026-12-03.md) — AIニュース2件、事業向け2件、最近の話題のIT記事3件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [MiniMax M4：2.74T MoEとSSD KV offload](digests/2026/12/2026-12-03.md#minimax-m4-report) | 2026-12-03 |
+| [Claude Code v2.1.335](digests/2026/12/2026-12-03.md#claude-code-21335) | 2026-12-03 |
+| [FePt材料開発のclosed-loop active learning](digests/2026/12/2026-12-03.md#fept-active-learning-closed-loop) | 2026-12-03 |
+| [Sup3rLoad：米国時間別電力需要projection](digests/2026/12/2026-12-03.md#sup3rload-us-electricity-projections) | 2026-12-03 |
+| [Cloudflareの2027年post-quantum移行](digests/2026/12/2026-12-03.md#cloudflare-quantum-leap-2027) | 2026-12-03 |
+| [agent harnessにeBPF型policy interface](digests/2026/12/2026-12-03.md#agent-harness-ebpf-ext) | 2026-12-01 |
+| [open-weight modelのlag分析](digests/2026/12/2026-12-03.md#open-weight-model-lag-analysis) | 2026-12-03 |
+
 [2026-12-02号](digests/2026/12/2026-12-02.md) — AIニュース2件、事業向け2件、最近の話題のIT記事3件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |
