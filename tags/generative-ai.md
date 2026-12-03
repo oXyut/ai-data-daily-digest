@@ -544,3 +544,12 @@
 | 2026-12-02 | [意思決定に効く不確実性をPCEで帰属](../digests/2026/12/2026-12-02.md#decision-relevant-uncertainty-pce) | 2026-12-02 |
 | 2026-12-02 | [Hetzner Inference API](../digests/2026/12/2026-12-02.md#hetzner-inference-api) | 2026-12-01 |
 | 2026-12-02 | [code-driven AI illustrations](../digests/2026/12/2026-12-02.md#code-driven-ai-illustrations) | 2026-11-28（newsletter再掲 2026-12-02） |
+
+## 2026-12-03
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-03 | [MiniMax M4：2.74T MoEとSSD KV offload](../digests/2026/12/2026-12-03.md#minimax-m4-report) | 2026-12-03 |
+| 2026-12-03 | [Claude Code v2.1.335](../digests/2026/12/2026-12-03.md#claude-code-21335) | 2026-12-03 |
+| 2026-12-03 | [agent harnessにeBPF型policy interface](../digests/2026/12/2026-12-03.md#agent-harness-ebpf-ext) | 2026-12-01 |
+| 2026-12-03 | [open-weight modelのlag分析](../digests/2026/12/2026-12-03.md#open-weight-model-lag-analysis) | 2026-12-03 |
