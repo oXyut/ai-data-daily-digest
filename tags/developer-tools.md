@@ -481,3 +481,10 @@
 | 2026-12-02 | [ty 1.0：高速Python type checker](../digests/2026/12/2026-12-02.md#ty-1-fast-python-type-checker) | 2026-12-01 |
 | 2026-12-02 | [Hetzner Inference API](../digests/2026/12/2026-12-02.md#hetzner-inference-api) | 2026-12-01 |
 | 2026-12-02 | [code-driven AI illustrations](../digests/2026/12/2026-12-02.md#code-driven-ai-illustrations) | 2026-11-28（newsletter再掲 2026-12-02） |
+
+## 2026-12-03
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-03 | [Claude Code v2.1.335](../digests/2026/12/2026-12-03.md#claude-code-21335) | 2026-12-03 |
+| 2026-12-03 | [agent harnessにeBPF型policy interface](../digests/2026/12/2026-12-03.md#agent-harness-ebpf-ext) | 2026-12-01 |
