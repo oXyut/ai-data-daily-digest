@@ -488,3 +488,10 @@
 | --- | --- | --- |
 | 2026-12-02 | [ORacle：術中生理foundation model](../digests/2026/12/2026-12-02.md#oracle-intraoperative-foundation-model) | 2026-12-02 |
 | 2026-12-02 | [Saudi沿岸建設のcost overrun予測](../digests/2026/12/2026-12-02.md#saudi-coastal-cost-overrun-ml) | 2026-12-02 |
+
+## 2026-12-03
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-03 | [FePt材料開発のclosed-loop active learning](../digests/2026/12/2026-12-03.md#fept-active-learning-closed-loop) | 2026-12-03 |
+| 2026-12-03 | [Sup3rLoad：米国時間別電力需要projection](../digests/2026/12/2026-12-03.md#sup3rload-us-electricity-projections) | 2026-12-03 |
