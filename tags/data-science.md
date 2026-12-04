@@ -459,3 +459,46 @@
 | --- | --- | --- |
 | 2026-11-28 | [金融予測の選択的risk–coverage最適化](../digests/2026/11/2026-11-28.md#financial-forecast-selective-risk-coverage) | 2026-11-28 |
 | 2026-11-28 | [異種feedbackを統合する推薦system](../digests/2026/11/2026-11-28.md#unified-recommender-multilevel-feedback) | 2026-11-28 |
+
+## 2026-11-29
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-11-29 | [既製杭のLightGBM＋conformal予測区間](../digests/2026/11/2026-11-29.md#precast-pile-lightgbm-conformal) | 2026-11-29 |
+| 2026-11-29 | [柑橘のhyperspectral品質推定](../digests/2026/11/2026-11-29.md#citrus-hyperspectral-sweetness-quality) | 2026-11-29 |
+
+## 2026-11-30
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-11-30 | [flexible電極のML多目的最適化](../digests/2026/11/2026-11-30.md#flex-electronics-ml-reproducible-electrodes) | 2026-11-30 |
+| 2026-11-30 | [機能性peptideのsimulation・ML screening](../digests/2026/11/2026-11-30.md#amyloid-peptide-ml-screening) | 2026-11-30 |
+
+
+## 2026-12-01
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-01 | [modular建築のgradient boosting cost予測](../digests/2026/12/2026-12-01.md#modular-building-xai-cost-prediction) | 2026-12-01 |
+| 2026-12-01 | [alcohol-free飲料のML flavor設計](../digests/2026/12/2026-12-01.md#alcohol-free-beverage-ml-flavor) | 2026-12-01 |
+
+## 2026-12-02
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-02 | [ORacle：術中生理foundation model](../digests/2026/12/2026-12-02.md#oracle-intraoperative-foundation-model) | 2026-12-02 |
+| 2026-12-02 | [Saudi沿岸建設のcost overrun予測](../digests/2026/12/2026-12-02.md#saudi-coastal-cost-overrun-ml) | 2026-12-02 |
+
+## 2026-12-03
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-03 | [FePt材料開発のclosed-loop active learning](../digests/2026/12/2026-12-03.md#fept-active-learning-closed-loop) | 2026-12-03 |
+| 2026-12-03 | [Sup3rLoad：米国時間別電力需要projection](../digests/2026/12/2026-12-03.md#sup3rload-us-electricity-projections) | 2026-12-03 |
+
+## 2026-12-04
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-04 | [救急記録から虫垂炎riskを外部検証](../digests/2026/12/2026-12-04.md#appendicitis-llm-xgboost) | 2026-12-04 |
+| 2026-12-04 | [医療cold chainのOPTIML予測](../digests/2026/12/2026-12-04.md#medical-cold-chain-optiml) | 2026-12-04 |
