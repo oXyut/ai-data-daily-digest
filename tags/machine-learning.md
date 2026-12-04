@@ -504,3 +504,11 @@
 | 2026-12-03 | [FePt材料開発のclosed-loop active learning](../digests/2026/12/2026-12-03.md#fept-active-learning-closed-loop) | 2026-12-03 |
 | 2026-12-03 | [Sup3rLoad：米国時間別電力需要projection](../digests/2026/12/2026-12-03.md#sup3rload-us-electricity-projections) | 2026-12-03 |
 | 2026-12-03 | [open-weight modelのlag分析](../digests/2026/12/2026-12-03.md#open-weight-model-lag-analysis) | 2026-12-03 |
+
+## 2026-12-04
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-04 | [Qwen4-35B-A3B：3B activeのmultimodal MoE](../digests/2026/12/2026-12-04.md#qwen4-35b-a3b) | 2026-12-04 |
+| 2026-12-04 | [救急記録から虫垂炎riskを外部検証](../digests/2026/12/2026-12-04.md#appendicitis-llm-xgboost) | 2026-12-04 |
+| 2026-12-04 | [医療cold chainのOPTIML予測](../digests/2026/12/2026-12-04.md#medical-cold-chain-optiml) | 2026-12-04 |
