@@ -488,3 +488,11 @@
 | --- | --- | --- |
 | 2026-12-03 | [Claude Code v2.1.335](../digests/2026/12/2026-12-03.md#claude-code-21335) | 2026-12-03 |
 | 2026-12-03 | [agent harnessにeBPF型policy interface](../digests/2026/12/2026-12-03.md#agent-harness-ebpf-ext) | 2026-12-01 |
+
+## 2026-12-04
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-04 | [ChromeのP-256 CA移行](../digests/2026/12/2026-12-04.md#chrome-p256-ca-transition) | 2026-12-03 |
+| 2026-12-04 | [threadless DbgOSのactor model](../digests/2026/12/2026-12-04.md#dbgos-actor-model) | 2026-12-03 |
+| 2026-12-04 | [Weavon v0.2.0：Rust製Pandoc互換converter](../digests/2026/12/2026-12-04.md#weavon-rust-pandoc) | 2026-12-04 |
