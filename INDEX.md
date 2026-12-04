@@ -6,6 +6,17 @@
 
 ### December
 
+[2026-12-04号](digests/2026/12/2026-12-04.md) — AIニュース1件、事業向け2件、最近の話題のIT記事3件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [Qwen4-35B-A3B：3B activeのmultimodal MoE](digests/2026/12/2026-12-04.md#qwen4-35b-a3b) | 2026-12-04 |
+| [救急記録から虫垂炎riskを外部検証](digests/2026/12/2026-12-04.md#appendicitis-llm-xgboost) | 2026-12-04 |
+| [医療cold chainのOPTIML予測](digests/2026/12/2026-12-04.md#medical-cold-chain-optiml) | 2026-12-04 |
+| [ChromeのP-256 CA移行](digests/2026/12/2026-12-04.md#chrome-p256-ca-transition) | 2026-12-03 |
+| [threadless DbgOSのactor model](digests/2026/12/2026-12-04.md#dbgos-actor-model) | 2026-12-03 |
+| [Weavon v0.2.0：Rust製Pandoc互換converter](digests/2026/12/2026-12-04.md#weavon-rust-pandoc) | 2026-12-04 |
+
 [2026-12-03号](digests/2026/12/2026-12-03.md) — AIニュース2件、事業向け2件、最近の話題のIT記事3件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |
