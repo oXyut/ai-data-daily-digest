@@ -6,6 +6,17 @@
 
 ### December
 
+[2026-12-05号](digests/2026/12/2026-12-05.md) — AIニュース1件、事業向け3件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [HealthGPT-Personal：患者別multimodal臨床LLM](digests/2026/12/2026-12-05.md#healthgpt-personal) | 2026-12-05 |
+| [臨床試験screeningをRAGで高速化](digests/2026/12/2026-12-05.md#clinical-trial-recruitment-rag) | 2026-12-05 |
+| [太陽熱polygenerationのML多目的最適化](digests/2026/12/2026-12-05.md#solar-polygeneration-ml-optimization) | 2026-12-05 |
+| [糖尿病性腎症のLightGBM screening](digests/2026/12/2026-12-05.md#dkd-lightgbm-screening) | 2026-12-05 |
+| [ESLintをRustへ全面rewriteしない理由](digests/2026/12/2026-12-05.md#eslint-rust-rewrite-tradeoffs) | 2026-12-03 |
+| [OpenAI mcpfs：MCPをfilesystemとしてmount](digests/2026/12/2026-12-05.md#openai-mcpfs) | 2026-12-01 |
+
 [2026-12-04号](digests/2026/12/2026-12-04.md) — AIニュース1件、事業向け2件、最近の話題のIT記事3件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |
