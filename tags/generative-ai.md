@@ -560,3 +560,10 @@
 | --- | --- | --- |
 | 2026-12-04 | [Qwen4-35B-A3B：3B activeのmultimodal MoE](../digests/2026/12/2026-12-04.md#qwen4-35b-a3b) | 2026-12-04 |
 | 2026-12-04 | [救急記録から虫垂炎riskを外部検証](../digests/2026/12/2026-12-04.md#appendicitis-llm-xgboost) | 2026-12-04 |
+
+## 2026-12-05
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-05 | [HealthGPT-Personal：患者別multimodal臨床LLM](../digests/2026/12/2026-12-05.md#healthgpt-personal) | 2026-12-05 |
+| 2026-12-05 | [臨床試験screeningをRAGで高速化](../digests/2026/12/2026-12-05.md#clinical-trial-recruitment-rag) | 2026-12-05 |
