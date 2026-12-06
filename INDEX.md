@@ -6,6 +6,16 @@
 
 ### December
 
+[2026-12-06号](digests/2026/12/2026-12-06.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [air-gapped組織のopen-weight LLM選定](digests/2026/12/2026-12-06.md#airgapped-llm-selection-hcmdp) | 2026-12-06 |
+| [sepsis＋心不全の28日死亡risk](digests/2026/12/2026-12-06.md#sepsis-hf-rsf-survival) | 2026-12-06 |
+| [arid climateのgreen hydrogen予測](digests/2026/12/2026-12-06.md#green-hydrogen-xai-emulator) | 2026-12-06 |
+| [agent memoryのraw log＋検索baseline](digests/2026/12/2026-12-06.md#agent-memory-raw-logs) | 2026-12-02 |
+| [OpenSSHのML-DSA-87＋ECDSA P-384 composite署名](digests/2026/12/2026-12-06.md#openssh-composite-mldsa87-p384) | 2026-12-06 |
+
 [2026-12-05号](digests/2026/12/2026-12-05.md) — AIニュース1件、事業向け3件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |
