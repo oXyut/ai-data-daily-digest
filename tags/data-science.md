@@ -510,3 +510,10 @@
 | 2026-12-05 | [臨床試験screeningをRAGで高速化](../digests/2026/12/2026-12-05.md#clinical-trial-recruitment-rag) | 2026-12-05 |
 | 2026-12-05 | [太陽熱polygenerationのML多目的最適化](../digests/2026/12/2026-12-05.md#solar-polygeneration-ml-optimization) | 2026-12-05 |
 | 2026-12-05 | [糖尿病性腎症のLightGBM screening](../digests/2026/12/2026-12-05.md#dkd-lightgbm-screening) | 2026-12-05 |
+
+## 2026-12-06
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-06 | [sepsis＋心不全の28日死亡risk](../digests/2026/12/2026-12-06.md#sepsis-hf-rsf-survival) | 2026-12-06 |
+| 2026-12-06 | [arid climateのgreen hydrogen予測](../digests/2026/12/2026-12-06.md#green-hydrogen-xai-emulator) | 2026-12-06 |
