@@ -567,3 +567,10 @@
 | --- | --- | --- |
 | 2026-12-05 | [HealthGPT-Personal：患者別multimodal臨床LLM](../digests/2026/12/2026-12-05.md#healthgpt-personal) | 2026-12-05 |
 | 2026-12-05 | [臨床試験screeningをRAGで高速化](../digests/2026/12/2026-12-05.md#clinical-trial-recruitment-rag) | 2026-12-05 |
+
+## 2026-12-06
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-06 | [air-gapped組織のopen-weight LLM選定](../digests/2026/12/2026-12-06.md#airgapped-llm-selection-hcmdp) | 2026-12-06 |
+| 2026-12-06 | [agent memoryのraw log＋検索baseline](../digests/2026/12/2026-12-06.md#agent-memory-raw-logs) | 2026-12-02 |
