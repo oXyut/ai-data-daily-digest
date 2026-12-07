@@ -6,6 +6,16 @@
 
 ### December
 
+[2026-12-07号](digests/2026/12/2026-12-07.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [ChatGPT-5.4のmultimodal臨床判断benchmark](digests/2026/12/2026-12-07.md#chatgpt54-multimodal-clinical-benchmark) | 2026-12-07 |
+| [鉄筋quenchingのhybrid DDPG制御](digests/2026/12/2026-12-07.md#tempcore-ddpg-digital-twin) | 2026-12-07 |
+| [Cu-Cr-Zr合金のclosed-loop ML設計](digests/2026/12/2026-12-07.md#cucrzr-ml-closed-loop-alloy) | 2026-12-07 |
+| [LLM UI Smells](digests/2026/12/2026-12-07.md#llm-ui-smells) | 2026-12-06（2026-12-07更新） |
+| [Tencent Hy4＋HyProverの数学research assistant](digests/2026/12/2026-12-07.md#tencent-hy4-math-research-assistant) | 2026-12-02 |
+
 [2026-12-06号](digests/2026/12/2026-12-06.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |
