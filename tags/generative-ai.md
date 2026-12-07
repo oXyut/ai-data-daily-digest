@@ -574,3 +574,11 @@
 | --- | --- | --- |
 | 2026-12-06 | [air-gapped組織のopen-weight LLM選定](../digests/2026/12/2026-12-06.md#airgapped-llm-selection-hcmdp) | 2026-12-06 |
 | 2026-12-06 | [agent memoryのraw log＋検索baseline](../digests/2026/12/2026-12-06.md#agent-memory-raw-logs) | 2026-12-02 |
+
+## 2026-12-07
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-07 | [ChatGPT-5.4のmultimodal臨床判断benchmark](../digests/2026/12/2026-12-07.md#chatgpt54-multimodal-clinical-benchmark) | 2026-12-07 |
+| 2026-12-07 | [LLM UI Smells](../digests/2026/12/2026-12-07.md#llm-ui-smells) | 2026-12-06（2026-12-07更新） |
+| 2026-12-07 | [Tencent Hy4＋HyProverの数学research assistant](../digests/2026/12/2026-12-07.md#tencent-hy4-math-research-assistant) | 2026-12-02 |
