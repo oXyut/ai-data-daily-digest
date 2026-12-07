@@ -529,3 +529,12 @@
 | 2026-12-06 | [air-gapped組織のopen-weight LLM選定](../digests/2026/12/2026-12-06.md#airgapped-llm-selection-hcmdp) | 2026-12-06 |
 | 2026-12-06 | [sepsis＋心不全の28日死亡risk](../digests/2026/12/2026-12-06.md#sepsis-hf-rsf-survival) | 2026-12-06 |
 | 2026-12-06 | [arid climateのgreen hydrogen予測](../digests/2026/12/2026-12-06.md#green-hydrogen-xai-emulator) | 2026-12-06 |
+
+## 2026-12-07
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-07 | [ChatGPT-5.4のmultimodal臨床判断benchmark](../digests/2026/12/2026-12-07.md#chatgpt54-multimodal-clinical-benchmark) | 2026-12-07 |
+| 2026-12-07 | [鉄筋quenchingのhybrid DDPG制御](../digests/2026/12/2026-12-07.md#tempcore-ddpg-digital-twin) | 2026-12-07 |
+| 2026-12-07 | [Cu-Cr-Zr合金のclosed-loop ML設計](../digests/2026/12/2026-12-07.md#cucrzr-ml-closed-loop-alloy) | 2026-12-07 |
+| 2026-12-07 | [Tencent Hy4＋HyProverの数学research assistant](../digests/2026/12/2026-12-07.md#tencent-hy4-math-research-assistant) | 2026-12-02 |
