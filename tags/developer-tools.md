@@ -510,3 +510,9 @@
 | --- | --- | --- |
 | 2026-12-06 | [agent memoryのraw log＋検索baseline](../digests/2026/12/2026-12-06.md#agent-memory-raw-logs) | 2026-12-02 |
 | 2026-12-06 | [OpenSSHのML-DSA-87＋ECDSA P-384 composite署名](../digests/2026/12/2026-12-06.md#openssh-composite-mldsa87-p384) | 2026-12-06 |
+
+## 2026-12-07
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-07 | [LLM UI Smells](../digests/2026/12/2026-12-07.md#llm-ui-smells) | 2026-12-06（2026-12-07更新） |
