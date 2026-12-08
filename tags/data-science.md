@@ -524,3 +524,9 @@
 | --- | --- | --- |
 | 2026-12-07 | [鉄筋quenchingのhybrid DDPG制御](../digests/2026/12/2026-12-07.md#tempcore-ddpg-digital-twin) | 2026-12-07 |
 | 2026-12-07 | [Cu-Cr-Zr合金のclosed-loop ML設計](../digests/2026/12/2026-12-07.md#cucrzr-ml-closed-loop-alloy) | 2026-12-07 |
+## 2026-12-08
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-08 | [病棟悪化予測のML meta-analysis](../digests/2026/12/2026-12-08.md#clinical-deterioration-ml-meta-analysis) | 2026-12-08 |
+| 2026-12-08 | [子宮頸部細胞分類のLAMF-Net](../digests/2026/12/2026-12-08.md#cervical-cell-lamf-net) | 2026-12-08 |
