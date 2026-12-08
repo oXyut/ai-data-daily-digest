@@ -582,3 +582,8 @@
 | 2026-12-07 | [ChatGPT-5.4のmultimodal臨床判断benchmark](../digests/2026/12/2026-12-07.md#chatgpt54-multimodal-clinical-benchmark) | 2026-12-07 |
 | 2026-12-07 | [LLM UI Smells](../digests/2026/12/2026-12-07.md#llm-ui-smells) | 2026-12-06（2026-12-07更新） |
 | 2026-12-07 | [Tencent Hy4＋HyProverの数学research assistant](../digests/2026/12/2026-12-07.md#tencent-hy4-math-research-assistant) | 2026-12-02 |
+## 2026-12-08
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-08 | [AI agent間の情報変質](../digests/2026/12/2026-12-08.md#ai-agent-information-mutation) | 2026-12-08 |
