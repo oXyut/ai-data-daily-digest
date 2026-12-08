@@ -538,3 +538,12 @@
 | 2026-12-07 | [鉄筋quenchingのhybrid DDPG制御](../digests/2026/12/2026-12-07.md#tempcore-ddpg-digital-twin) | 2026-12-07 |
 | 2026-12-07 | [Cu-Cr-Zr合金のclosed-loop ML設計](../digests/2026/12/2026-12-07.md#cucrzr-ml-closed-loop-alloy) | 2026-12-07 |
 | 2026-12-07 | [Tencent Hy4＋HyProverの数学research assistant](../digests/2026/12/2026-12-07.md#tencent-hy4-math-research-assistant) | 2026-12-02 |
+## 2026-12-08
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-08 | [AI agent間の情報変質](../digests/2026/12/2026-12-08.md#ai-agent-information-mutation) | 2026-12-08 |
+| 2026-12-08 | [病棟悪化予測のML meta-analysis](../digests/2026/12/2026-12-08.md#clinical-deterioration-ml-meta-analysis) | 2026-12-08 |
+| 2026-12-08 | [子宮頸部細胞分類のLAMF-Net](../digests/2026/12/2026-12-08.md#cervical-cell-lamf-net) | 2026-12-08 |
+| 2026-12-08 | [Cohere Transcribe 2](../digests/2026/12/2026-12-08.md#cohere-transcribe-2) | 2026-12-07 |
+| 2026-12-08 | [NeDO：learned iterative solver](../digests/2026/12/2026-12-08.md#nedo-neural-deformable-optimizer) | 2026-12-06 |
