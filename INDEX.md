@@ -6,6 +6,16 @@
 
 ### December
 
+[2026-12-08号](digests/2026/12/2026-12-08.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [AI agent間の情報変質](digests/2026/12/2026-12-08.md#ai-agent-information-mutation) | 2026-12-08 |
+| [病棟悪化予測のML meta-analysis](digests/2026/12/2026-12-08.md#clinical-deterioration-ml-meta-analysis) | 2026-12-08 |
+| [子宮頸部細胞分類のLAMF-Net](digests/2026/12/2026-12-08.md#cervical-cell-lamf-net) | 2026-12-08 |
+| [Cohere Transcribe 2](digests/2026/12/2026-12-08.md#cohere-transcribe-2) | 2026-12-07 |
+| [NeDO：learned iterative solver](digests/2026/12/2026-12-08.md#nedo-neural-deformable-optimizer) | 2026-12-06 |
+
 [2026-12-07号](digests/2026/12/2026-12-07.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |
