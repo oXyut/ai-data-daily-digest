@@ -6,6 +6,16 @@
 
 ### December
 
+[2026-12-09号](digests/2026/12/2026-12-09.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [FLUX 3.1 Video](digests/2026/12/2026-12-09.md#flux-31-video) | 2026-12-09 |
+| [炭鉱事故の重症度予測](digests/2026/12/2026-12-09.md#coal-injury-severity-xai) | 2026-12-09 |
+| [地下水MLのvalidation・baseline監査](digests/2026/12/2026-12-09.md#groundwater-ml-validation-baselines) | 2026-12-09 |
+| [Cloudflare CLI cf 1.0](digests/2026/12/2026-12-09.md#cloudflare-cf-cli-1) | 2026-12-08 |
+| [open-source network switch ASIC](digests/2026/12/2026-12-09.md#network-switch-asic) | 2026-11-09 |
+
 [2026-12-08号](digests/2026/12/2026-12-08.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |
