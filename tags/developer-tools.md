@@ -516,3 +516,11 @@
 | 掲載号 | トピック | 発表元の公開日 |
 | --- | --- | --- |
 | 2026-12-07 | [LLM UI Smells](../digests/2026/12/2026-12-07.md#llm-ui-smells) | 2026-12-06（2026-12-07更新） |
+
+## 2026-12-09
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-09 | [FLUX 3.1 Video](../digests/2026/12/2026-12-09.md#flux-31-video) | 2026-12-09 |
+| 2026-12-09 | [Cloudflare CLI cf 1.0](../digests/2026/12/2026-12-09.md#cloudflare-cf-cli-1) | 2026-12-08 |
+| 2026-12-09 | [open-source network switch ASIC](../digests/2026/12/2026-12-09.md#network-switch-asic) | 2026-11-09 |
