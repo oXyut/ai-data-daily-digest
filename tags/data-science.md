@@ -530,3 +530,10 @@
 | --- | --- | --- |
 | 2026-12-08 | [病棟悪化予測のML meta-analysis](../digests/2026/12/2026-12-08.md#clinical-deterioration-ml-meta-analysis) | 2026-12-08 |
 | 2026-12-08 | [子宮頸部細胞分類のLAMF-Net](../digests/2026/12/2026-12-08.md#cervical-cell-lamf-net) | 2026-12-08 |
+
+## 2026-12-09
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-09 | [炭鉱事故の重症度予測](../digests/2026/12/2026-12-09.md#coal-injury-severity-xai) | 2026-12-09 |
+| 2026-12-09 | [地下水MLのvalidation・baseline監査](../digests/2026/12/2026-12-09.md#groundwater-ml-validation-baselines) | 2026-12-09 |
