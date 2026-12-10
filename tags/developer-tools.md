@@ -524,3 +524,10 @@
 | 2026-12-09 | [FLUX 3.1 Video](../digests/2026/12/2026-12-09.md#flux-31-video) | 2026-12-09 |
 | 2026-12-09 | [Cloudflare CLI cf 1.0](../digests/2026/12/2026-12-09.md#cloudflare-cf-cli-1) | 2026-12-08 |
 | 2026-12-09 | [open-source network switch ASIC](../digests/2026/12/2026-12-09.md#network-switch-asic) | 2026-11-09 |
+
+## 2026-12-10
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-10 | [Perplexity Agent API browser](../digests/2026/12/2026-12-10.md#perplexity-agent-api-browser) | 2026-12-10 |
+| 2026-12-10 | [Cloudflare security-audit skill新版](../digests/2026/12/2026-12-10.md#cloudflare-security-audit-skill-v2) | 2026-12-09 |
