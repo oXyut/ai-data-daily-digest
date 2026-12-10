@@ -6,6 +6,18 @@
 
 ### December
 
+[2026-12-10号](digests/2026/12/2026-12-10.md) — AIニュース3件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [QVAC TranscribePsy2](digests/2026/12/2026-12-10.md#qvac-transcribepsy2) | 2026-12-10 |
+| [Claude Duet一般提供](digests/2026/12/2026-12-10.md#claude-duet-ga) | 2026-12-10 |
+| [Perplexity Agent API browser](digests/2026/12/2026-12-10.md#perplexity-agent-api-browser) | 2026-12-10 |
+| [薬剤関連問題risk層別化](digests/2026/12/2026-12-10.md#drug-related-problem-risk-stratification) | 2026-12-10 |
+| [STL＋RFの30分先電力需要予測](digests/2026/12/2026-12-10.md#electricity-demand-stl-rf) | 2026-12-10 |
+| [Cloudflare security-audit skill新版](digests/2026/12/2026-12-10.md#cloudflare-security-audit-skill-v2) | 2026-12-09 |
+| [Universal Brain Model](digests/2026/12/2026-12-10.md#universal-brain-model) | 2026-12-09 |
+
 [2026-12-09号](digests/2026/12/2026-12-09.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |
