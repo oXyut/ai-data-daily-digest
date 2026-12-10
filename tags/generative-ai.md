@@ -593,3 +593,11 @@
 | 掲載号 | トピック | 発表元の公開日 |
 | --- | --- | --- |
 | 2026-12-09 | [FLUX 3.1 Video](../digests/2026/12/2026-12-09.md#flux-31-video) | 2026-12-09 |
+
+## 2026-12-10
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-10 | [QVAC TranscribePsy2](../digests/2026/12/2026-12-10.md#qvac-transcribepsy2) | 2026-12-10 |
+| 2026-12-10 | [Claude Duet一般提供](../digests/2026/12/2026-12-10.md#claude-duet-ga) | 2026-12-10 |
+| 2026-12-10 | [Perplexity Agent API browser](../digests/2026/12/2026-12-10.md#perplexity-agent-api-browser) | 2026-12-10 |
