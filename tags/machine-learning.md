@@ -554,3 +554,12 @@
 | --- | --- | --- |
 | 2026-12-09 | [炭鉱事故の重症度予測](../digests/2026/12/2026-12-09.md#coal-injury-severity-xai) | 2026-12-09 |
 | 2026-12-09 | [地下水MLのvalidation・baseline監査](../digests/2026/12/2026-12-09.md#groundwater-ml-validation-baselines) | 2026-12-09 |
+
+## 2026-12-10
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-10 | [QVAC TranscribePsy2](../digests/2026/12/2026-12-10.md#qvac-transcribepsy2) | 2026-12-10 |
+| 2026-12-10 | [薬剤関連問題risk層別化](../digests/2026/12/2026-12-10.md#drug-related-problem-risk-stratification) | 2026-12-10 |
+| 2026-12-10 | [STL＋RFの30分先電力需要予測](../digests/2026/12/2026-12-10.md#electricity-demand-stl-rf) | 2026-12-10 |
+| 2026-12-10 | [Universal Brain Model](../digests/2026/12/2026-12-10.md#universal-brain-model) | 2026-12-09 |
