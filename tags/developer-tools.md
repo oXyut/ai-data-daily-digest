@@ -531,3 +531,10 @@
 | --- | --- | --- |
 | 2026-12-10 | [Perplexity Agent API browser](../digests/2026/12/2026-12-10.md#perplexity-agent-api-browser) | 2026-12-10 |
 | 2026-12-10 | [Cloudflare security-audit skill新版](../digests/2026/12/2026-12-10.md#cloudflare-security-audit-skill-v2) | 2026-12-09 |
+
+## 2026-12-11
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-11 | [GitLabのhidden ai-context](../digests/2026/12/2026-12-11.md#gitlab-hidden-ai-context) | 2026-12-10 |
+| 2026-12-11 | [Qwen-SVG](../digests/2026/12/2026-12-11.md#qwen-svg) | 2026-12-09 |
