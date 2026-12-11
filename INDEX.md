@@ -6,6 +6,17 @@
 
 ### December
 
+[2026-12-11号](digests/2026/12/2026-12-11.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [Kanana-2-o-1.3b](digests/2026/12/2026-12-11.md#kanana-2-o-1-3b) | 2026-12-11 |
+| [SenseNova Realita](digests/2026/12/2026-12-11.md#sensenova-realita) | 2026-12-11 |
+| [学業risk予測の時間設計](digests/2026/12/2026-12-11.md#academic-risk-temporal-gains) | 2026-12-11 |
+| [UniCredit PolandのAI音声・chat agent](digests/2026/12/2026-12-11.md#unicredit-ai-agents) | 2026-12-11 |
+| [GitLabのhidden ai-context](digests/2026/12/2026-12-11.md#gitlab-hidden-ai-context) | 2026-12-10 |
+| [Qwen-SVG](digests/2026/12/2026-12-11.md#qwen-svg) | 2026-12-09 |
+
 [2026-12-10号](digests/2026/12/2026-12-10.md) — AIニュース3件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |
