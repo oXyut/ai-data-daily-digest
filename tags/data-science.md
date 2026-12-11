@@ -459,3 +459,94 @@
 | --- | --- | --- |
 | 2026-11-28 | [金融予測の選択的risk–coverage最適化](../digests/2026/11/2026-11-28.md#financial-forecast-selective-risk-coverage) | 2026-11-28 |
 | 2026-11-28 | [異種feedbackを統合する推薦system](../digests/2026/11/2026-11-28.md#unified-recommender-multilevel-feedback) | 2026-11-28 |
+
+## 2026-11-29
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-11-29 | [既製杭のLightGBM＋conformal予測区間](../digests/2026/11/2026-11-29.md#precast-pile-lightgbm-conformal) | 2026-11-29 |
+| 2026-11-29 | [柑橘のhyperspectral品質推定](../digests/2026/11/2026-11-29.md#citrus-hyperspectral-sweetness-quality) | 2026-11-29 |
+
+## 2026-11-30
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-11-30 | [flexible電極のML多目的最適化](../digests/2026/11/2026-11-30.md#flex-electronics-ml-reproducible-electrodes) | 2026-11-30 |
+| 2026-11-30 | [機能性peptideのsimulation・ML screening](../digests/2026/11/2026-11-30.md#amyloid-peptide-ml-screening) | 2026-11-30 |
+
+
+## 2026-12-01
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-01 | [modular建築のgradient boosting cost予測](../digests/2026/12/2026-12-01.md#modular-building-xai-cost-prediction) | 2026-12-01 |
+| 2026-12-01 | [alcohol-free飲料のML flavor設計](../digests/2026/12/2026-12-01.md#alcohol-free-beverage-ml-flavor) | 2026-12-01 |
+
+## 2026-12-02
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-02 | [ORacle：術中生理foundation model](../digests/2026/12/2026-12-02.md#oracle-intraoperative-foundation-model) | 2026-12-02 |
+| 2026-12-02 | [Saudi沿岸建設のcost overrun予測](../digests/2026/12/2026-12-02.md#saudi-coastal-cost-overrun-ml) | 2026-12-02 |
+
+## 2026-12-03
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-03 | [FePt材料開発のclosed-loop active learning](../digests/2026/12/2026-12-03.md#fept-active-learning-closed-loop) | 2026-12-03 |
+| 2026-12-03 | [Sup3rLoad：米国時間別電力需要projection](../digests/2026/12/2026-12-03.md#sup3rload-us-electricity-projections) | 2026-12-03 |
+
+## 2026-12-04
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-04 | [救急記録から虫垂炎riskを外部検証](../digests/2026/12/2026-12-04.md#appendicitis-llm-xgboost) | 2026-12-04 |
+| 2026-12-04 | [医療cold chainのOPTIML予測](../digests/2026/12/2026-12-04.md#medical-cold-chain-optiml) | 2026-12-04 |
+
+## 2026-12-05
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-05 | [臨床試験screeningをRAGで高速化](../digests/2026/12/2026-12-05.md#clinical-trial-recruitment-rag) | 2026-12-05 |
+| 2026-12-05 | [太陽熱polygenerationのML多目的最適化](../digests/2026/12/2026-12-05.md#solar-polygeneration-ml-optimization) | 2026-12-05 |
+| 2026-12-05 | [糖尿病性腎症のLightGBM screening](../digests/2026/12/2026-12-05.md#dkd-lightgbm-screening) | 2026-12-05 |
+
+## 2026-12-06
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-06 | [sepsis＋心不全の28日死亡risk](../digests/2026/12/2026-12-06.md#sepsis-hf-rsf-survival) | 2026-12-06 |
+| 2026-12-06 | [arid climateのgreen hydrogen予測](../digests/2026/12/2026-12-06.md#green-hydrogen-xai-emulator) | 2026-12-06 |
+
+## 2026-12-07
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-07 | [鉄筋quenchingのhybrid DDPG制御](../digests/2026/12/2026-12-07.md#tempcore-ddpg-digital-twin) | 2026-12-07 |
+| 2026-12-07 | [Cu-Cr-Zr合金のclosed-loop ML設計](../digests/2026/12/2026-12-07.md#cucrzr-ml-closed-loop-alloy) | 2026-12-07 |
+## 2026-12-08
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-08 | [病棟悪化予測のML meta-analysis](../digests/2026/12/2026-12-08.md#clinical-deterioration-ml-meta-analysis) | 2026-12-08 |
+| 2026-12-08 | [子宮頸部細胞分類のLAMF-Net](../digests/2026/12/2026-12-08.md#cervical-cell-lamf-net) | 2026-12-08 |
+
+## 2026-12-09
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-09 | [炭鉱事故の重症度予測](../digests/2026/12/2026-12-09.md#coal-injury-severity-xai) | 2026-12-09 |
+| 2026-12-09 | [地下水MLのvalidation・baseline監査](../digests/2026/12/2026-12-09.md#groundwater-ml-validation-baselines) | 2026-12-09 |
+
+## 2026-12-10
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-10 | [薬剤関連問題risk層別化](../digests/2026/12/2026-12-10.md#drug-related-problem-risk-stratification) | 2026-12-10 |
+| 2026-12-10 | [STL＋RFの30分先電力需要予測](../digests/2026/12/2026-12-10.md#electricity-demand-stl-rf) | 2026-12-10 |
+
+## 2026-12-11
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-11 | [学業risk予測の時間設計](../digests/2026/12/2026-12-11.md#academic-risk-temporal-gains) | 2026-12-11 |

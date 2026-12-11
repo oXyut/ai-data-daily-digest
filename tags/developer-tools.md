@@ -446,3 +446,95 @@
 | --- | --- | --- |
 | 2026-11-28 | [SATD検出：CodeBERT・prompt LLM・RAG比較](../digests/2026/11/2026-11-28.md#satd-codebert-llm-rag) | 2026-11-28 |
 | 2026-11-28 | [GGUFに隠れたmalwareとgguf-radar](../digests/2026/11/2026-11-28.md#gguf-hidden-malware-radar) | 2026-11-27 |
+
+## 2026-11-29
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-11-29 | [Claude Codeのtask framing予備実験](../digests/2026/11/2026-11-29.md#claude-code-task-framing-study) | 2026-11（ページ表示。HN投稿は11/28） |
+| 2026-11-29 | [Convex Agent Skillのtrust boundary](../digests/2026/11/2026-11-29.md#convex-agent-skill-trust-boundary) | 2026-10-26（11/28更新） |
+
+## 2026-11-30
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-11-30 | [AnthropicのAI-assisted EDK II脆弱性調査](../digests/2026/11/2026-11-30.md#anthropic-edk2-ai-firmware-cve) | 2026-11-30 |
+| 2026-11-30 | [failoverを日常運用へ組み込む](../digests/2026/11/2026-11-30.md#failover-normal-operations) | 2026-11-25 |
+| 2026-11-30 | [TrojanMaxxing：VLM weightへのbackdoor注入](../digests/2026/11/2026-11-30.md#trojanmaxxing-vlm-backdoor) | 2026-11-20 |
+
+
+## 2026-12-01
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-01 | [Amazon Ergo：open-weight agent model](../digests/2026/12/2026-12-01.md#amazon-ergo-open-weights-agent-model) | 2026-12-01 |
+| 2026-12-01 | [Google Antigravityの科学文献dataset抽出・引用検証](../digests/2026/12/2026-12-01.md#google-antigravity-scientific-literature) | 2026-12-01 |
+| 2026-12-01 | [agent harnessのvisual guide](../digests/2026/12/2026-12-01.md#agent-harnesses-visual-guide) | 2026-11-30 |
+| 2026-12-01 | [Linux cgroupのTCP throttling調査](../digests/2026/12/2026-12-01.md#linux-cgroup-tcp-throttling) | 2026-11-25 |
+| 2026-12-01 | [Rust製NVIDIA kernel driver nvdriver](../digests/2026/12/2026-12-01.md#nvdriver-rust-nvidia-kernel) | 2026-11-29 |
+
+## 2026-12-02
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-02 | [Qoder QBot：cloud AI team](../digests/2026/12/2026-12-02.md#qoder-qbot-cloud-ai-team) | 2026-12-02 |
+| 2026-12-02 | [ty 1.0：高速Python type checker](../digests/2026/12/2026-12-02.md#ty-1-fast-python-type-checker) | 2026-12-01 |
+| 2026-12-02 | [Hetzner Inference API](../digests/2026/12/2026-12-02.md#hetzner-inference-api) | 2026-12-01 |
+| 2026-12-02 | [code-driven AI illustrations](../digests/2026/12/2026-12-02.md#code-driven-ai-illustrations) | 2026-11-28（newsletter再掲 2026-12-02） |
+
+## 2026-12-03
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-03 | [Claude Code v2.1.335](../digests/2026/12/2026-12-03.md#claude-code-21335) | 2026-12-03 |
+| 2026-12-03 | [agent harnessにeBPF型policy interface](../digests/2026/12/2026-12-03.md#agent-harness-ebpf-ext) | 2026-12-01 |
+
+## 2026-12-04
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-04 | [ChromeのP-256 CA移行](../digests/2026/12/2026-12-04.md#chrome-p256-ca-transition) | 2026-12-03 |
+| 2026-12-04 | [threadless DbgOSのactor model](../digests/2026/12/2026-12-04.md#dbgos-actor-model) | 2026-12-03 |
+| 2026-12-04 | [Weavon v0.2.0：Rust製Pandoc互換converter](../digests/2026/12/2026-12-04.md#weavon-rust-pandoc) | 2026-12-04 |
+
+## 2026-12-05
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-05 | [ESLintをRustへ全面rewriteしない理由](../digests/2026/12/2026-12-05.md#eslint-rust-rewrite-tradeoffs) | 2026-12-03 |
+| 2026-12-05 | [OpenAI mcpfs：MCPをfilesystemとしてmount](../digests/2026/12/2026-12-05.md#openai-mcpfs) | 2026-12-01 |
+
+## 2026-12-06
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-06 | [agent memoryのraw log＋検索baseline](../digests/2026/12/2026-12-06.md#agent-memory-raw-logs) | 2026-12-02 |
+| 2026-12-06 | [OpenSSHのML-DSA-87＋ECDSA P-384 composite署名](../digests/2026/12/2026-12-06.md#openssh-composite-mldsa87-p384) | 2026-12-06 |
+
+## 2026-12-07
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-07 | [LLM UI Smells](../digests/2026/12/2026-12-07.md#llm-ui-smells) | 2026-12-06（2026-12-07更新） |
+
+## 2026-12-09
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-09 | [FLUX 3.1 Video](../digests/2026/12/2026-12-09.md#flux-31-video) | 2026-12-09 |
+| 2026-12-09 | [Cloudflare CLI cf 1.0](../digests/2026/12/2026-12-09.md#cloudflare-cf-cli-1) | 2026-12-08 |
+| 2026-12-09 | [open-source network switch ASIC](../digests/2026/12/2026-12-09.md#network-switch-asic) | 2026-11-09 |
+
+## 2026-12-10
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-10 | [Perplexity Agent API browser](../digests/2026/12/2026-12-10.md#perplexity-agent-api-browser) | 2026-12-10 |
+| 2026-12-10 | [Cloudflare security-audit skill新版](../digests/2026/12/2026-12-10.md#cloudflare-security-audit-skill-v2) | 2026-12-09 |
+
+## 2026-12-11
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-11 | [GitLabのhidden ai-context](../digests/2026/12/2026-12-11.md#gitlab-hidden-ai-context) | 2026-12-10 |
+| 2026-12-11 | [Qwen-SVG](../digests/2026/12/2026-12-11.md#qwen-svg) | 2026-12-09 |

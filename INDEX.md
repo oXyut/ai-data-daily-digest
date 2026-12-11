@@ -4,7 +4,150 @@
 
 ## 2026
 
+### December
+
+[2026-12-11号](digests/2026/12/2026-12-11.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [Kanana-2-o-1.3b](digests/2026/12/2026-12-11.md#kanana-2-o-1-3b) | 2026-12-11 |
+| [SenseNova Realita](digests/2026/12/2026-12-11.md#sensenova-realita) | 2026-12-11 |
+| [学業risk予測の時間設計](digests/2026/12/2026-12-11.md#academic-risk-temporal-gains) | 2026-12-11 |
+| [UniCredit PolandのAI音声・chat agent](digests/2026/12/2026-12-11.md#unicredit-ai-agents) | 2026-12-11 |
+| [GitLabのhidden ai-context](digests/2026/12/2026-12-11.md#gitlab-hidden-ai-context) | 2026-12-10 |
+| [Qwen-SVG](digests/2026/12/2026-12-11.md#qwen-svg) | 2026-12-09 |
+
+[2026-12-10号](digests/2026/12/2026-12-10.md) — AIニュース3件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [QVAC TranscribePsy2](digests/2026/12/2026-12-10.md#qvac-transcribepsy2) | 2026-12-10 |
+| [Claude Duet一般提供](digests/2026/12/2026-12-10.md#claude-duet-ga) | 2026-12-10 |
+| [Perplexity Agent API browser](digests/2026/12/2026-12-10.md#perplexity-agent-api-browser) | 2026-12-10 |
+| [薬剤関連問題risk層別化](digests/2026/12/2026-12-10.md#drug-related-problem-risk-stratification) | 2026-12-10 |
+| [STL＋RFの30分先電力需要予測](digests/2026/12/2026-12-10.md#electricity-demand-stl-rf) | 2026-12-10 |
+| [Cloudflare security-audit skill新版](digests/2026/12/2026-12-10.md#cloudflare-security-audit-skill-v2) | 2026-12-09 |
+| [Universal Brain Model](digests/2026/12/2026-12-10.md#universal-brain-model) | 2026-12-09 |
+
+[2026-12-09号](digests/2026/12/2026-12-09.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [FLUX 3.1 Video](digests/2026/12/2026-12-09.md#flux-31-video) | 2026-12-09 |
+| [炭鉱事故の重症度予測](digests/2026/12/2026-12-09.md#coal-injury-severity-xai) | 2026-12-09 |
+| [地下水MLのvalidation・baseline監査](digests/2026/12/2026-12-09.md#groundwater-ml-validation-baselines) | 2026-12-09 |
+| [Cloudflare CLI cf 1.0](digests/2026/12/2026-12-09.md#cloudflare-cf-cli-1) | 2026-12-08 |
+| [open-source network switch ASIC](digests/2026/12/2026-12-09.md#network-switch-asic) | 2026-11-09 |
+
+[2026-12-08号](digests/2026/12/2026-12-08.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [AI agent間の情報変質](digests/2026/12/2026-12-08.md#ai-agent-information-mutation) | 2026-12-08 |
+| [病棟悪化予測のML meta-analysis](digests/2026/12/2026-12-08.md#clinical-deterioration-ml-meta-analysis) | 2026-12-08 |
+| [子宮頸部細胞分類のLAMF-Net](digests/2026/12/2026-12-08.md#cervical-cell-lamf-net) | 2026-12-08 |
+| [Cohere Transcribe 2](digests/2026/12/2026-12-08.md#cohere-transcribe-2) | 2026-12-07 |
+| [NeDO：learned iterative solver](digests/2026/12/2026-12-08.md#nedo-neural-deformable-optimizer) | 2026-12-06 |
+
+[2026-12-07号](digests/2026/12/2026-12-07.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [ChatGPT-5.4のmultimodal臨床判断benchmark](digests/2026/12/2026-12-07.md#chatgpt54-multimodal-clinical-benchmark) | 2026-12-07 |
+| [鉄筋quenchingのhybrid DDPG制御](digests/2026/12/2026-12-07.md#tempcore-ddpg-digital-twin) | 2026-12-07 |
+| [Cu-Cr-Zr合金のclosed-loop ML設計](digests/2026/12/2026-12-07.md#cucrzr-ml-closed-loop-alloy) | 2026-12-07 |
+| [LLM UI Smells](digests/2026/12/2026-12-07.md#llm-ui-smells) | 2026-12-06（2026-12-07更新） |
+| [Tencent Hy4＋HyProverの数学research assistant](digests/2026/12/2026-12-07.md#tencent-hy4-math-research-assistant) | 2026-12-02 |
+
+[2026-12-06号](digests/2026/12/2026-12-06.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [air-gapped組織のopen-weight LLM選定](digests/2026/12/2026-12-06.md#airgapped-llm-selection-hcmdp) | 2026-12-06 |
+| [sepsis＋心不全の28日死亡risk](digests/2026/12/2026-12-06.md#sepsis-hf-rsf-survival) | 2026-12-06 |
+| [arid climateのgreen hydrogen予測](digests/2026/12/2026-12-06.md#green-hydrogen-xai-emulator) | 2026-12-06 |
+| [agent memoryのraw log＋検索baseline](digests/2026/12/2026-12-06.md#agent-memory-raw-logs) | 2026-12-02 |
+| [OpenSSHのML-DSA-87＋ECDSA P-384 composite署名](digests/2026/12/2026-12-06.md#openssh-composite-mldsa87-p384) | 2026-12-06 |
+
+[2026-12-05号](digests/2026/12/2026-12-05.md) — AIニュース1件、事業向け3件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [HealthGPT-Personal：患者別multimodal臨床LLM](digests/2026/12/2026-12-05.md#healthgpt-personal) | 2026-12-05 |
+| [臨床試験screeningをRAGで高速化](digests/2026/12/2026-12-05.md#clinical-trial-recruitment-rag) | 2026-12-05 |
+| [太陽熱polygenerationのML多目的最適化](digests/2026/12/2026-12-05.md#solar-polygeneration-ml-optimization) | 2026-12-05 |
+| [糖尿病性腎症のLightGBM screening](digests/2026/12/2026-12-05.md#dkd-lightgbm-screening) | 2026-12-05 |
+| [ESLintをRustへ全面rewriteしない理由](digests/2026/12/2026-12-05.md#eslint-rust-rewrite-tradeoffs) | 2026-12-03 |
+| [OpenAI mcpfs：MCPをfilesystemとしてmount](digests/2026/12/2026-12-05.md#openai-mcpfs) | 2026-12-01 |
+
+[2026-12-04号](digests/2026/12/2026-12-04.md) — AIニュース1件、事業向け2件、最近の話題のIT記事3件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [Qwen4-35B-A3B：3B activeのmultimodal MoE](digests/2026/12/2026-12-04.md#qwen4-35b-a3b) | 2026-12-04 |
+| [救急記録から虫垂炎riskを外部検証](digests/2026/12/2026-12-04.md#appendicitis-llm-xgboost) | 2026-12-04 |
+| [医療cold chainのOPTIML予測](digests/2026/12/2026-12-04.md#medical-cold-chain-optiml) | 2026-12-04 |
+| [ChromeのP-256 CA移行](digests/2026/12/2026-12-04.md#chrome-p256-ca-transition) | 2026-12-03 |
+| [threadless DbgOSのactor model](digests/2026/12/2026-12-04.md#dbgos-actor-model) | 2026-12-03 |
+| [Weavon v0.2.0：Rust製Pandoc互換converter](digests/2026/12/2026-12-04.md#weavon-rust-pandoc) | 2026-12-04 |
+
+[2026-12-03号](digests/2026/12/2026-12-03.md) — AIニュース2件、事業向け2件、最近の話題のIT記事3件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [MiniMax M4：2.74T MoEとSSD KV offload](digests/2026/12/2026-12-03.md#minimax-m4-report) | 2026-12-03 |
+| [Claude Code v2.1.335](digests/2026/12/2026-12-03.md#claude-code-21335) | 2026-12-03 |
+| [FePt材料開発のclosed-loop active learning](digests/2026/12/2026-12-03.md#fept-active-learning-closed-loop) | 2026-12-03 |
+| [Sup3rLoad：米国時間別電力需要projection](digests/2026/12/2026-12-03.md#sup3rload-us-electricity-projections) | 2026-12-03 |
+| [Cloudflareの2027年post-quantum移行](digests/2026/12/2026-12-03.md#cloudflare-quantum-leap-2027) | 2026-12-03 |
+| [agent harnessにeBPF型policy interface](digests/2026/12/2026-12-03.md#agent-harness-ebpf-ext) | 2026-12-01 |
+| [open-weight modelのlag分析](digests/2026/12/2026-12-03.md#open-weight-model-lag-analysis) | 2026-12-03 |
+
+[2026-12-02号](digests/2026/12/2026-12-02.md) — AIニュース2件、事業向け2件、最近の話題のIT記事3件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [Qoder QBot：cloud AI team](digests/2026/12/2026-12-02.md#qoder-qbot-cloud-ai-team) | 2026-12-02 |
+| [意思決定に効く不確実性をPCEで帰属](digests/2026/12/2026-12-02.md#decision-relevant-uncertainty-pce) | 2026-12-02 |
+| [ORacle：術中生理foundation model](digests/2026/12/2026-12-02.md#oracle-intraoperative-foundation-model) | 2026-12-02 |
+| [Saudi沿岸建設のcost overrun予測](digests/2026/12/2026-12-02.md#saudi-coastal-cost-overrun-ml) | 2026-12-02 |
+| [ty 1.0：高速Python type checker](digests/2026/12/2026-12-02.md#ty-1-fast-python-type-checker) | 2026-12-01 |
+| [Hetzner Inference API](digests/2026/12/2026-12-02.md#hetzner-inference-api) | 2026-12-01 |
+| [code-driven AI illustrations](digests/2026/12/2026-12-02.md#code-driven-ai-illustrations) | 2026-11-28（newsletter再掲 2026-12-02） |
+
+[2026-12-01号](digests/2026/12/2026-12-01.md) — AIニュース2件、事業向け2件、最近の話題のIT記事3件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [Amazon Ergo：open-weight agent model](digests/2026/12/2026-12-01.md#amazon-ergo-open-weights-agent-model) | 2026-12-01 |
+| [Google Antigravityの科学文献dataset抽出・引用検証](digests/2026/12/2026-12-01.md#google-antigravity-scientific-literature) | 2026-12-01 |
+| [modular建築のgradient boosting cost予測](digests/2026/12/2026-12-01.md#modular-building-xai-cost-prediction) | 2026-12-01 |
+| [alcohol-free飲料のML flavor設計](digests/2026/12/2026-12-01.md#alcohol-free-beverage-ml-flavor) | 2026-12-01 |
+| [agent harnessのvisual guide](digests/2026/12/2026-12-01.md#agent-harnesses-visual-guide) | 2026-11-30 |
+| [Linux cgroupのTCP throttling調査](digests/2026/12/2026-12-01.md#linux-cgroup-tcp-throttling) | 2026-11-25 |
+| [Rust製NVIDIA kernel driver nvdriver](digests/2026/12/2026-12-01.md#nvdriver-rust-nvidia-kernel) | 2026-11-29 |
+
 ### November
+
+[2026-11-30号](digests/2026/11/2026-11-30.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [AnthropicのAI-assisted EDK II脆弱性調査](digests/2026/11/2026-11-30.md#anthropic-edk2-ai-firmware-cve) | 2026-11-30 |
+| [flexible電極のML多目的最適化](digests/2026/11/2026-11-30.md#flex-electronics-ml-reproducible-electrodes) | 2026-11-30 |
+| [機能性peptideのsimulation・ML screening](digests/2026/11/2026-11-30.md#amyloid-peptide-ml-screening) | 2026-11-30 |
+| [failoverを日常運用へ組み込む](digests/2026/11/2026-11-30.md#failover-normal-operations) | 2026-11-25 |
+| [TrojanMaxxing：VLM weightへのbackdoor注入](digests/2026/11/2026-11-30.md#trojanmaxxing-vlm-backdoor) | 2026-11-20 |
+
+[2026-11-29号](digests/2026/11/2026-11-29.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [次音高予測で現れる和声潜在表現](digests/2026/11/2026-11-29.md#tonal-music-next-pitch-harmonic-latents) | 2026-11-29 |
+| [既製杭のLightGBM＋conformal予測区間](digests/2026/11/2026-11-29.md#precast-pile-lightgbm-conformal) | 2026-11-29 |
+| [柑橘のhyperspectral品質推定](digests/2026/11/2026-11-29.md#citrus-hyperspectral-sweetness-quality) | 2026-11-29 |
+| [Claude Codeのtask framing予備実験](digests/2026/11/2026-11-29.md#claude-code-task-framing-study) | 2026-11（ページ表示。HN投稿は11/28） |
+| [Convex Agent Skillのtrust boundary](digests/2026/11/2026-11-29.md#convex-agent-skill-trust-boundary) | 2026-10-26（11/28更新） |
 
 [2026-11-28号](digests/2026/11/2026-11-28.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 

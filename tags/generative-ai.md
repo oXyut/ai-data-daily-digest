@@ -511,3 +511,102 @@
 | 2026-11-28 | [SATD検出：CodeBERT・prompt LLM・RAG比較](../digests/2026/11/2026-11-28.md#satd-codebert-llm-rag) | 2026-11-28 |
 | 2026-11-28 | [DeepCrossAttentionの動的residual routing](../digests/2026/11/2026-11-28.md#deepcrossattention-dynamic-residual-routing) | 2026-11-23 |
 | 2026-11-28 | [GGUFに隠れたmalwareとgguf-radar](../digests/2026/11/2026-11-28.md#gguf-hidden-malware-radar) | 2026-11-27 |
+
+## 2026-11-29
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-11-29 | [次音高予測で現れる和声潜在表現](../digests/2026/11/2026-11-29.md#tonal-music-next-pitch-harmonic-latents) | 2026-11-29 |
+| 2026-11-29 | [Claude Codeのtask framing予備実験](../digests/2026/11/2026-11-29.md#claude-code-task-framing-study) | 2026-11（ページ表示。HN投稿は11/28） |
+| 2026-11-29 | [Convex Agent Skillのtrust boundary](../digests/2026/11/2026-11-29.md#convex-agent-skill-trust-boundary) | 2026-10-26（11/28更新） |
+
+## 2026-11-30
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-11-30 | [AnthropicのAI-assisted EDK II脆弱性調査](../digests/2026/11/2026-11-30.md#anthropic-edk2-ai-firmware-cve) | 2026-11-30 |
+| 2026-11-30 | [TrojanMaxxing：VLM weightへのbackdoor注入](../digests/2026/11/2026-11-30.md#trojanmaxxing-vlm-backdoor) | 2026-11-20 |
+
+
+## 2026-12-01
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-01 | [Amazon Ergo：open-weight agent model](../digests/2026/12/2026-12-01.md#amazon-ergo-open-weights-agent-model) | 2026-12-01 |
+| 2026-12-01 | [Google Antigravityの科学文献dataset抽出・引用検証](../digests/2026/12/2026-12-01.md#google-antigravity-scientific-literature) | 2026-12-01 |
+| 2026-12-01 | [agent harnessのvisual guide](../digests/2026/12/2026-12-01.md#agent-harnesses-visual-guide) | 2026-11-30 |
+
+## 2026-12-02
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-02 | [Qoder QBot：cloud AI team](../digests/2026/12/2026-12-02.md#qoder-qbot-cloud-ai-team) | 2026-12-02 |
+| 2026-12-02 | [意思決定に効く不確実性をPCEで帰属](../digests/2026/12/2026-12-02.md#decision-relevant-uncertainty-pce) | 2026-12-02 |
+| 2026-12-02 | [Hetzner Inference API](../digests/2026/12/2026-12-02.md#hetzner-inference-api) | 2026-12-01 |
+| 2026-12-02 | [code-driven AI illustrations](../digests/2026/12/2026-12-02.md#code-driven-ai-illustrations) | 2026-11-28（newsletter再掲 2026-12-02） |
+
+## 2026-12-03
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-03 | [MiniMax M4：2.74T MoEとSSD KV offload](../digests/2026/12/2026-12-03.md#minimax-m4-report) | 2026-12-03 |
+| 2026-12-03 | [Claude Code v2.1.335](../digests/2026/12/2026-12-03.md#claude-code-21335) | 2026-12-03 |
+| 2026-12-03 | [agent harnessにeBPF型policy interface](../digests/2026/12/2026-12-03.md#agent-harness-ebpf-ext) | 2026-12-01 |
+| 2026-12-03 | [open-weight modelのlag分析](../digests/2026/12/2026-12-03.md#open-weight-model-lag-analysis) | 2026-12-03 |
+
+## 2026-12-04
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-04 | [Qwen4-35B-A3B：3B activeのmultimodal MoE](../digests/2026/12/2026-12-04.md#qwen4-35b-a3b) | 2026-12-04 |
+| 2026-12-04 | [救急記録から虫垂炎riskを外部検証](../digests/2026/12/2026-12-04.md#appendicitis-llm-xgboost) | 2026-12-04 |
+
+## 2026-12-05
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-05 | [HealthGPT-Personal：患者別multimodal臨床LLM](../digests/2026/12/2026-12-05.md#healthgpt-personal) | 2026-12-05 |
+| 2026-12-05 | [臨床試験screeningをRAGで高速化](../digests/2026/12/2026-12-05.md#clinical-trial-recruitment-rag) | 2026-12-05 |
+
+## 2026-12-06
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-06 | [air-gapped組織のopen-weight LLM選定](../digests/2026/12/2026-12-06.md#airgapped-llm-selection-hcmdp) | 2026-12-06 |
+| 2026-12-06 | [agent memoryのraw log＋検索baseline](../digests/2026/12/2026-12-06.md#agent-memory-raw-logs) | 2026-12-02 |
+
+## 2026-12-07
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-07 | [ChatGPT-5.4のmultimodal臨床判断benchmark](../digests/2026/12/2026-12-07.md#chatgpt54-multimodal-clinical-benchmark) | 2026-12-07 |
+| 2026-12-07 | [LLM UI Smells](../digests/2026/12/2026-12-07.md#llm-ui-smells) | 2026-12-06（2026-12-07更新） |
+| 2026-12-07 | [Tencent Hy4＋HyProverの数学research assistant](../digests/2026/12/2026-12-07.md#tencent-hy4-math-research-assistant) | 2026-12-02 |
+## 2026-12-08
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-08 | [AI agent間の情報変質](../digests/2026/12/2026-12-08.md#ai-agent-information-mutation) | 2026-12-08 |
+
+## 2026-12-09
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-09 | [FLUX 3.1 Video](../digests/2026/12/2026-12-09.md#flux-31-video) | 2026-12-09 |
+
+## 2026-12-10
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-10 | [QVAC TranscribePsy2](../digests/2026/12/2026-12-10.md#qvac-transcribepsy2) | 2026-12-10 |
+| 2026-12-10 | [Claude Duet一般提供](../digests/2026/12/2026-12-10.md#claude-duet-ga) | 2026-12-10 |
+| 2026-12-10 | [Perplexity Agent API browser](../digests/2026/12/2026-12-10.md#perplexity-agent-api-browser) | 2026-12-10 |
+
+## 2026-12-11
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-11 | [Kanana-2-o-1.3b](../digests/2026/12/2026-12-11.md#kanana-2-o-1-3b) | 2026-12-11 |
+| 2026-12-11 | [SenseNova Realita](../digests/2026/12/2026-12-11.md#sensenova-realita) | 2026-12-11 |
+| 2026-12-11 | [UniCredit PolandのAI音声・chat agent](../digests/2026/12/2026-12-11.md#unicredit-ai-agents) | 2026-12-11 |
+| 2026-12-11 | [Qwen-SVG](../digests/2026/12/2026-12-11.md#qwen-svg) | 2026-12-09 |
