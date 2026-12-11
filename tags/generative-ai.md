@@ -601,3 +601,12 @@
 | 2026-12-10 | [QVAC TranscribePsy2](../digests/2026/12/2026-12-10.md#qvac-transcribepsy2) | 2026-12-10 |
 | 2026-12-10 | [Claude Duet一般提供](../digests/2026/12/2026-12-10.md#claude-duet-ga) | 2026-12-10 |
 | 2026-12-10 | [Perplexity Agent API browser](../digests/2026/12/2026-12-10.md#perplexity-agent-api-browser) | 2026-12-10 |
+
+## 2026-12-11
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-11 | [Kanana-2-o-1.3b](../digests/2026/12/2026-12-11.md#kanana-2-o-1-3b) | 2026-12-11 |
+| 2026-12-11 | [SenseNova Realita](../digests/2026/12/2026-12-11.md#sensenova-realita) | 2026-12-11 |
+| 2026-12-11 | [UniCredit PolandのAI音声・chat agent](../digests/2026/12/2026-12-11.md#unicredit-ai-agents) | 2026-12-11 |
+| 2026-12-11 | [Qwen-SVG](../digests/2026/12/2026-12-11.md#qwen-svg) | 2026-12-09 |
