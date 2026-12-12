@@ -538,3 +538,11 @@
 | --- | --- | --- |
 | 2026-12-11 | [GitLabのhidden ai-context](../digests/2026/12/2026-12-11.md#gitlab-hidden-ai-context) | 2026-12-10 |
 | 2026-12-11 | [Qwen-SVG](../digests/2026/12/2026-12-11.md#qwen-svg) | 2026-12-09 |
+
+## 2026-12-12
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-12 | [GPT-6.3 Astra](../digests/2026/12/2026-12-12.md#gpt-6-3-astra) | 2026-12-12（JST） |
+| 2026-12-12 | [Search Smuggling](../digests/2026/12/2026-12-12.md#search-smuggling) | 2026-12-08 |
+| 2026-12-12 | [Cosmopolitan libc 5.0](../digests/2026/12/2026-12-12.md#cosmopolitan-libc-5) | 2026-12-10 |
