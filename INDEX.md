@@ -6,6 +6,15 @@
 
 ### December
 
+[2026-12-12号](digests/2026/12/2026-12-12.md) — AIニュース1件、事業向け1件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [GPT-6.3 Astra](digests/2026/12/2026-12-12.md#gpt-6-3-astra) | 2026-12-12（JST） |
+| [CHIMERA-Tab](digests/2026/12/2026-12-12.md#chimera-tab-bank-marketing) | 2026-12-12 |
+| [Search Smuggling](digests/2026/12/2026-12-12.md#search-smuggling) | 2026-12-08 |
+| [Cosmopolitan libc 5.0](digests/2026/12/2026-12-12.md#cosmopolitan-libc-5) | 2026-12-10 |
+
 [2026-12-11号](digests/2026/12/2026-12-11.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |
