@@ -610,3 +610,10 @@
 | 2026-12-11 | [SenseNova Realita](../digests/2026/12/2026-12-11.md#sensenova-realita) | 2026-12-11 |
 | 2026-12-11 | [UniCredit PolandのAI音声・chat agent](../digests/2026/12/2026-12-11.md#unicredit-ai-agents) | 2026-12-11 |
 | 2026-12-11 | [Qwen-SVG](../digests/2026/12/2026-12-11.md#qwen-svg) | 2026-12-09 |
+
+## 2026-12-12
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-12 | [GPT-6.3 Astra](../digests/2026/12/2026-12-12.md#gpt-6-3-astra) | 2026-12-12（JST） |
+| 2026-12-12 | [Search Smuggling](../digests/2026/12/2026-12-12.md#search-smuggling) | 2026-12-08 |
