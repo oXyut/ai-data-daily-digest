@@ -571,3 +571,9 @@
 | 2026-12-11 | [Kanana-2-o-1.3b](../digests/2026/12/2026-12-11.md#kanana-2-o-1-3b) | 2026-12-11 |
 | 2026-12-11 | [SenseNova Realita](../digests/2026/12/2026-12-11.md#sensenova-realita) | 2026-12-11 |
 | 2026-12-11 | [学業risk予測の時間設計](../digests/2026/12/2026-12-11.md#academic-risk-temporal-gains) | 2026-12-11 |
+
+## 2026-12-12
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-12 | [CHIMERA-Tab](../digests/2026/12/2026-12-12.md#chimera-tab-bank-marketing) | 2026-12-12 |
