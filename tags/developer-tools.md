@@ -546,3 +546,11 @@
 | 2026-12-12 | [GPT-6.3 Astra](../digests/2026/12/2026-12-12.md#gpt-6-3-astra) | 2026-12-12（JST） |
 | 2026-12-12 | [Search Smuggling](../digests/2026/12/2026-12-12.md#search-smuggling) | 2026-12-08 |
 | 2026-12-12 | [Cosmopolitan libc 5.0](../digests/2026/12/2026-12-12.md#cosmopolitan-libc-5) | 2026-12-10 |
+
+## 2026-12-13
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-13 | [Safe C／Safe C++ v0.5.10](../digests/2026/12/2026-12-13.md#safe-c-v0510) | 2026-12-13（JST） |
+| 2026-12-13 | [Portable Markdown 0.1](../digests/2026/12/2026-12-13.md#portable-markdown) | 2026-12-13（紹介記事） |
+| 2026-12-13 | [AI駆動開発の「非決定論×非決定論」](../digests/2026/12/2026-12-13.md#ai-development-nondeterminism) | 2026-12-11 |

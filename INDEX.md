@@ -6,6 +6,16 @@
 
 ### December
 
+[2026-12-13号](digests/2026/12/2026-12-13.md) — AIニュース0件、事業向け2件、最近の話題のIT記事3件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [中国小麦のrisk-aware最適化](digests/2026/12/2026-12-13.md#wheat-risk-aware-optimization) | 2026-12-13 |
+| [無線給電設計のGPR surrogate](digests/2026/12/2026-12-13.md#wireless-power-gpr) | 2026-12-13 |
+| [Safe C／Safe C++ v0.5.10](digests/2026/12/2026-12-13.md#safe-c-v0510) | 2026-12-13（JST） |
+| [Portable Markdown 0.1](digests/2026/12/2026-12-13.md#portable-markdown) | 2026-12-13（紹介記事） |
+| [AI駆動開発の「非決定論×非決定論」](digests/2026/12/2026-12-13.md#ai-development-nondeterminism) | 2026-12-11 |
+
 [2026-12-12号](digests/2026/12/2026-12-12.md) — AIニュース1件、事業向け1件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |

@@ -556,3 +556,10 @@
 | 掲載号 | トピック | 発表元の公開日 |
 | --- | --- | --- |
 | 2026-12-12 | [CHIMERA-Tab](../digests/2026/12/2026-12-12.md#chimera-tab-bank-marketing) | 2026-12-12 |
+
+## 2026-12-13
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-13 | [中国小麦のrisk-aware最適化](../digests/2026/12/2026-12-13.md#wheat-risk-aware-optimization) | 2026-12-13 |
+| 2026-12-13 | [無線給電設計のGPR surrogate](../digests/2026/12/2026-12-13.md#wireless-power-gpr) | 2026-12-13 |
