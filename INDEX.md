@@ -6,6 +6,17 @@
 
 ### December
 
+[2026-12-14号](digests/2026/12/2026-12-14.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [DeepSeek-V4.1-Flash-1214](digests/2026/12/2026-12-14.md#deepseek-v41-flash-1214) | 2026-12-14 |
+| [OpenAI Skydive](digests/2026/12/2026-12-14.md#openai-skydive) | 2026-12-14 |
+| [専門家preferenceによる粒子加速器最適化](digests/2026/12/2026-12-14.md#preference-aligned-accelerator-optimization) | 2026-12-14 |
+| [カモミール収穫cost最適化](digests/2026/12/2026-12-14.md#chamomile-harvest-cost-optimization) | 2026-12-14 |
+| [First Steps on a New Server](digests/2026/12/2026-12-14.md#first-steps-new-server) | 2026-05-17 |
+| [Open-weight modelのdeterministic infohash](digests/2026/12/2026-12-14.md#deterministic-model-infohashes) | 2026-12-14（UTC） |
+
 [2026-12-13号](digests/2026/12/2026-12-13.md) — AIニュース0件、事業向け2件、最近の話題のIT記事3件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |

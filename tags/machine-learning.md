@@ -584,3 +584,10 @@
 | --- | --- | --- |
 | 2026-12-13 | [中国小麦のrisk-aware最適化](../digests/2026/12/2026-12-13.md#wheat-risk-aware-optimization) | 2026-12-13 |
 | 2026-12-13 | [無線給電設計のGPR surrogate](../digests/2026/12/2026-12-13.md#wireless-power-gpr) | 2026-12-13 |
+
+## 2026-12-14
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-14 | [DeepSeek-V4.1-Flash-1214](../digests/2026/12/2026-12-14.md#deepseek-v41-flash-1214) | 2026-12-14 |
+| 2026-12-14 | [専門家preferenceによる粒子加速器最適化](../digests/2026/12/2026-12-14.md#preference-aligned-accelerator-optimization) | 2026-12-14 |

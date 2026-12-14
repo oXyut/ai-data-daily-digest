@@ -554,3 +554,11 @@
 | 2026-12-13 | [Safe C／Safe C++ v0.5.10](../digests/2026/12/2026-12-13.md#safe-c-v0510) | 2026-12-13（JST） |
 | 2026-12-13 | [Portable Markdown 0.1](../digests/2026/12/2026-12-13.md#portable-markdown) | 2026-12-13（紹介記事） |
 | 2026-12-13 | [AI駆動開発の「非決定論×非決定論」](../digests/2026/12/2026-12-13.md#ai-development-nondeterminism) | 2026-12-11 |
+
+## 2026-12-14
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-14 | [DeepSeek-V4.1-Flash-1214](../digests/2026/12/2026-12-14.md#deepseek-v41-flash-1214) | 2026-12-14 |
+| 2026-12-14 | [First Steps on a New Server](../digests/2026/12/2026-12-14.md#first-steps-new-server) | 2026-05-17 |
+| 2026-12-14 | [Open-weight modelのdeterministic infohash](../digests/2026/12/2026-12-14.md#deterministic-model-infohashes) | 2026-12-14（UTC） |
