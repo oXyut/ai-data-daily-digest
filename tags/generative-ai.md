@@ -630,3 +630,10 @@
 | --- | --- | --- |
 | 2026-12-14 | [DeepSeek-V4.1-Flash-1214](../digests/2026/12/2026-12-14.md#deepseek-v41-flash-1214) | 2026-12-14 |
 | 2026-12-14 | [OpenAI Skydive](../digests/2026/12/2026-12-14.md#openai-skydive) | 2026-12-14 |
+
+## 2026-12-15
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-15 | [Lyria 4](../digests/2026/12/2026-12-15.md#lyria-4) | 2026-12-15 |
+| 2026-12-15 | [Technical Review at Oxide](../digests/2026/12/2026-12-15.md#technical-review-oxide) | 2026-12-14 |

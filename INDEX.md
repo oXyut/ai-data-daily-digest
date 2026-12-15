@@ -6,6 +6,16 @@
 
 ### December
 
+[2026-12-15号](digests/2026/12/2026-12-15.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [Lyria 4](digests/2026/12/2026-12-15.md#lyria-4) | 2026-12-15 |
+| [Kumo-Labs TLP](digests/2026/12/2026-12-15.md#kumo-labs-tlp) | 2026-12-15 |
+| [個人別clinician workload予測](digests/2026/12/2026-12-15.md#clinician-workload-personalized-ml) | 2026-12-15 |
+| [Technical Review at Oxide](digests/2026/12/2026-12-15.md#technical-review-oxide) | 2026-12-14 |
+| [LLM Memory Calculator](digests/2026/12/2026-12-15.md#llm-memory-calculator) | 2026-12-14 |
+
 [2026-12-14号](digests/2026/12/2026-12-14.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |

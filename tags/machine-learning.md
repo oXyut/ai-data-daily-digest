@@ -591,3 +591,10 @@
 | --- | --- | --- |
 | 2026-12-14 | [DeepSeek-V4.1-Flash-1214](../digests/2026/12/2026-12-14.md#deepseek-v41-flash-1214) | 2026-12-14 |
 | 2026-12-14 | [専門家preferenceによる粒子加速器最適化](../digests/2026/12/2026-12-14.md#preference-aligned-accelerator-optimization) | 2026-12-14 |
+
+## 2026-12-15
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-15 | [Kumo-Labs TLP](../digests/2026/12/2026-12-15.md#kumo-labs-tlp) | 2026-12-15 |
+| 2026-12-15 | [個人別clinician workload予測](../digests/2026/12/2026-12-15.md#clinician-workload-personalized-ml) | 2026-12-15 |
