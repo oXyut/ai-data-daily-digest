@@ -569,3 +569,11 @@
 | --- | --- | --- |
 | 2026-12-15 | [Technical Review at Oxide](../digests/2026/12/2026-12-15.md#technical-review-oxide) | 2026-12-14 |
 | 2026-12-15 | [LLM Memory Calculator](../digests/2026/12/2026-12-15.md#llm-memory-calculator) | 2026-12-14 |
+
+## 2026-12-16
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-16 | [Gemini Titanium](../digests/2026/12/2026-12-16.md#gemini-titanium) | 2026-12-16 |
+| 2026-12-16 | [ilogs：LLMによるlossless圧縮](../digests/2026/12/2026-12-16.md#ilogs-llm-compression) | 2026-12-15 |
+| 2026-12-16 | [AI attack toolsとtech debt](../digests/2026/12/2026-12-16.md#ai-attack-tech-debt) | 2026-12-15 |

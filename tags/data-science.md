@@ -577,3 +577,9 @@
 | --- | --- | --- |
 | 2026-12-15 | [Kumo-Labs TLP](../digests/2026/12/2026-12-15.md#kumo-labs-tlp) | 2026-12-15 |
 | 2026-12-15 | [個人別clinician workload予測](../digests/2026/12/2026-12-15.md#clinician-workload-personalized-ml) | 2026-12-15 |
+
+## 2026-12-16
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-16 | [ATOM：sensor-to-decision保守最適化](../digests/2026/12/2026-12-16.md#atom-maintenance-optimization) | 2026-12-16（会議版は2026-07-03） |

@@ -637,3 +637,10 @@
 | --- | --- | --- |
 | 2026-12-15 | [Lyria 4](../digests/2026/12/2026-12-15.md#lyria-4) | 2026-12-15 |
 | 2026-12-15 | [Technical Review at Oxide](../digests/2026/12/2026-12-15.md#technical-review-oxide) | 2026-12-14 |
+
+## 2026-12-16
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-16 | [Gemini Titanium](../digests/2026/12/2026-12-16.md#gemini-titanium) | 2026-12-16 |
+| 2026-12-16 | [CASCADE：agentic skillの蓄積と移転](../digests/2026/12/2026-12-16.md#cascade-agentic-skills) | 2026-12-16 |

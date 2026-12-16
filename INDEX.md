@@ -6,6 +6,16 @@
 
 ### December
 
+[2026-12-16号](digests/2026/12/2026-12-16.md) — AIニュース2件、事業向け1件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [Gemini Titanium](digests/2026/12/2026-12-16.md#gemini-titanium) | 2026-12-16 |
+| [CASCADE](digests/2026/12/2026-12-16.md#cascade-agentic-skills) | 2026-12-16 |
+| [ATOM保守最適化](digests/2026/12/2026-12-16.md#atom-maintenance-optimization) | 2026-12-16（会議版は2026-07-03） |
+| [ilogs](digests/2026/12/2026-12-16.md#ilogs-llm-compression) | 2026-12-15 |
+| [AI attack toolsとtech debt](digests/2026/12/2026-12-16.md#ai-attack-tech-debt) | 2026-12-15 |
+
 [2026-12-15号](digests/2026/12/2026-12-15.md) — AIニュース1件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |

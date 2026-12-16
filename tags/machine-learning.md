@@ -598,3 +598,11 @@
 | --- | --- | --- |
 | 2026-12-15 | [Kumo-Labs TLP](../digests/2026/12/2026-12-15.md#kumo-labs-tlp) | 2026-12-15 |
 | 2026-12-15 | [個人別clinician workload予測](../digests/2026/12/2026-12-15.md#clinician-workload-personalized-ml) | 2026-12-15 |
+
+## 2026-12-16
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-16 | [CASCADE：agentic skillの蓄積と移転](../digests/2026/12/2026-12-16.md#cascade-agentic-skills) | 2026-12-16 |
+| 2026-12-16 | [ATOM：sensor-to-decision保守最適化](../digests/2026/12/2026-12-16.md#atom-maintenance-optimization) | 2026-12-16（会議版は2026-07-03） |
+| 2026-12-16 | [ilogs：LLMによるlossless圧縮](../digests/2026/12/2026-12-16.md#ilogs-llm-compression) | 2026-12-15 |
