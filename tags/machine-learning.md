@@ -606,3 +606,11 @@
 | 2026-12-16 | [CASCADE：agentic skillの蓄積と移転](../digests/2026/12/2026-12-16.md#cascade-agentic-skills) | 2026-12-16 |
 | 2026-12-16 | [ATOM：sensor-to-decision保守最適化](../digests/2026/12/2026-12-16.md#atom-maintenance-optimization) | 2026-12-16（会議版は2026-07-03） |
 | 2026-12-16 | [ilogs：LLMによるlossless圧縮](../digests/2026/12/2026-12-16.md#ilogs-llm-compression) | 2026-12-15 |
+
+## 2026-12-17
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-17 | [Mistral 5 Nano／Flash](../digests/2026/12/2026-12-17.md#mistral-5-nano-flash) | 2026-12-17 |
+| 2026-12-17 | [RETRO-SENSE家庭電力予測](../digests/2026/12/2026-12-17.md#retro-sense-energy) | 2026-12-17 |
+| 2026-12-17 | [UPX-RiskNet-DL](../digests/2026/12/2026-12-17.md#upx-risknet) | 2026-12-17 |

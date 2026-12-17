@@ -6,6 +6,17 @@
 
 ### December
 
+[2026-12-17号](digests/2026/12/2026-12-17.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [Mistral 5 Nano／Flash](digests/2026/12/2026-12-17.md#mistral-5-nano-flash) | 2026-12-17 |
+| [Muse Realtime Voice](digests/2026/12/2026-12-17.md#muse-realtime-voice) | 2026-12-17 |
+| [RETRO-SENSE家庭電力予測](digests/2026/12/2026-12-17.md#retro-sense-energy) | 2026-12-17 |
+| [UPX-RiskNet-DL](digests/2026/12/2026-12-17.md#upx-risknet) | 2026-12-17 |
+| [AI出力のhandoff負債](digests/2026/12/2026-12-17.md#ai-output-handoff) | 2026-12-17（JST） |
+| [Dirty Wrap](digests/2026/12/2026-12-17.md#dirty-wrap-linux) | 2026-12-16（JSTでは2026-12-17） |
+
 [2026-12-16号](digests/2026/12/2026-12-16.md) — AIニュース2件、事業向け1件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |

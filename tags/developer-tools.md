@@ -577,3 +577,12 @@
 | 2026-12-16 | [Gemini Titanium](../digests/2026/12/2026-12-16.md#gemini-titanium) | 2026-12-16 |
 | 2026-12-16 | [ilogs：LLMによるlossless圧縮](../digests/2026/12/2026-12-16.md#ilogs-llm-compression) | 2026-12-15 |
 | 2026-12-16 | [AI attack toolsとtech debt](../digests/2026/12/2026-12-16.md#ai-attack-tech-debt) | 2026-12-15 |
+
+## 2026-12-17
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-17 | [Mistral 5 Nano／Flash](../digests/2026/12/2026-12-17.md#mistral-5-nano-flash) | 2026-12-17 |
+| 2026-12-17 | [Muse Realtime Voice](../digests/2026/12/2026-12-17.md#muse-realtime-voice) | 2026-12-17 |
+| 2026-12-17 | [AI出力のhandoff負債](../digests/2026/12/2026-12-17.md#ai-output-handoff) | 2026-12-17（JST） |
+| 2026-12-17 | [Dirty Wrap](../digests/2026/12/2026-12-17.md#dirty-wrap-linux) | 2026-12-16（JSTでは2026-12-17） |
