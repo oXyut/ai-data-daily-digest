@@ -586,3 +586,13 @@
 | 2026-12-17 | [Muse Realtime Voice](../digests/2026/12/2026-12-17.md#muse-realtime-voice) | 2026-12-17 |
 | 2026-12-17 | [AI出力のhandoff負債](../digests/2026/12/2026-12-17.md#ai-output-handoff) | 2026-12-17（JST） |
 | 2026-12-17 | [Dirty Wrap](../digests/2026/12/2026-12-17.md#dirty-wrap-linux) | 2026-12-16（JSTでは2026-12-17） |
+
+## 2026-12-18
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-18 | [GPT-Live-1.2](../digests/2026/12/2026-12-18.md#gpt-live-1-2) | 2026-12-18 |
+| 2026-12-18 | [Gemini Helium](../digests/2026/12/2026-12-18.md#gemini-helium) | 2026-12-18 |
+| 2026-12-18 | [Looker×ChatGPT Work](../digests/2026/12/2026-12-18.md#looker-chatgpt-data-agent) | 2026-12-18 |
+| 2026-12-18 | [NoModem](../digests/2026/12/2026-12-18.md#nomodem-esp32-lte) | 2026-12-17（JST） |
+| 2026-12-18 | [Magnolia post-quantum CA](../digests/2026/12/2026-12-18.md#magnolia-post-quantum-ca) | 2026-12-17 |

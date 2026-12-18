@@ -6,6 +6,16 @@
 
 ### December
 
+[2026-12-18号](digests/2026/12/2026-12-18.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [GPT-Live-1.2](digests/2026/12/2026-12-18.md#gpt-live-1-2) | 2026-12-18 |
+| [Gemini Helium](digests/2026/12/2026-12-18.md#gemini-helium) | 2026-12-18 |
+| [Looker×ChatGPT Work](digests/2026/12/2026-12-18.md#looker-chatgpt-data-agent) | 2026-12-18 |
+| [agent-mediated researchの監督測定](digests/2026/12/2026-12-18.md#codex-human-oversight) | 2026-12-18 |
+| [NoModem](digests/2026/12/2026-12-18.md#nomodem-esp32-lte) | 2026-12-17（JST） |
+| [Magnolia post-quantum CA](digests/2026/12/2026-12-18.md#magnolia-post-quantum-ca) | 2026-12-17 |
 [2026-12-17号](digests/2026/12/2026-12-17.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |

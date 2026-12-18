@@ -614,3 +614,11 @@
 | 2026-12-17 | [Mistral 5 Nano／Flash](../digests/2026/12/2026-12-17.md#mistral-5-nano-flash) | 2026-12-17 |
 | 2026-12-17 | [RETRO-SENSE家庭電力予測](../digests/2026/12/2026-12-17.md#retro-sense-energy) | 2026-12-17 |
 | 2026-12-17 | [UPX-RiskNet-DL](../digests/2026/12/2026-12-17.md#upx-risknet) | 2026-12-17 |
+
+## 2026-12-18
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-18 | [GPT-Live-1.2](../digests/2026/12/2026-12-18.md#gpt-live-1-2) | 2026-12-18 |
+| 2026-12-18 | [Gemini Helium](../digests/2026/12/2026-12-18.md#gemini-helium) | 2026-12-18 |
+| 2026-12-18 | [agent-mediated researchの監督測定](../digests/2026/12/2026-12-18.md#codex-human-oversight) | 2026-12-18 |

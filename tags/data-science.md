@@ -590,3 +590,10 @@
 | --- | --- | --- |
 | 2026-12-17 | [RETRO-SENSE家庭電力予測](../digests/2026/12/2026-12-17.md#retro-sense-energy) | 2026-12-17 |
 | 2026-12-17 | [UPX-RiskNet-DL](../digests/2026/12/2026-12-17.md#upx-risknet) | 2026-12-17 |
+
+## 2026-12-18
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-18 | [Looker×ChatGPT Work](../digests/2026/12/2026-12-18.md#looker-chatgpt-data-agent) | 2026-12-18 |
+| 2026-12-18 | [agent-mediated researchの監督測定](../digests/2026/12/2026-12-18.md#codex-human-oversight) | 2026-12-18 |
