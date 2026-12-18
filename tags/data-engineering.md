@@ -250,3 +250,16 @@
 | 掲載号 | トピック | 発表元の公開日 |
 | --- | --- | --- |
 | 2026-11-27 | [workload-aware lakehouse maintenanceの階層型強化学習](../digests/2026/11/2026-11-27.md#lakehouse-maintenance-hierarchical-rl) | 2026-11-27 |
+
+
+## 2026-12-01
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-01 | [Linux cgroupのTCP throttling調査](../digests/2026/12/2026-12-01.md#linux-cgroup-tcp-throttling) | 2026-11-25 |
+
+## 2026-12-18
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-18 | [Looker×ChatGPT Work](../digests/2026/12/2026-12-18.md#looker-chatgpt-data-agent) | 2026-12-18 |
