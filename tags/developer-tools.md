@@ -596,3 +596,11 @@
 | 2026-12-18 | [Looker×ChatGPT Work](../digests/2026/12/2026-12-18.md#looker-chatgpt-data-agent) | 2026-12-18 |
 | 2026-12-18 | [NoModem](../digests/2026/12/2026-12-18.md#nomodem-esp32-lte) | 2026-12-17（JST） |
 | 2026-12-18 | [Magnolia post-quantum CA](../digests/2026/12/2026-12-18.md#magnolia-post-quantum-ca) | 2026-12-17 |
+
+## 2026-12-19
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-19 | [SpannerCG](../digests/2026/12/2026-12-19.md#spannercg-code-graph) | 2026-12-19 |
+| 2026-12-19 | [Rattle verified parserの3 bugs](../digests/2026/12/2026-12-19.md#rattle-verified-parser-bugs) | 2026-12-19 |
+| 2026-12-19 | [GitLab post-quantum SSH](../digests/2026/12/2026-12-19.md#gitlab-post-quantum-ssh) | 2026-12-18 |

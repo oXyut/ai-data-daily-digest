@@ -6,6 +6,14 @@
 
 ### December
 
+[2026-12-19号](digests/2026/12/2026-12-19.md) — AIニュース1件、事業向け0件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [SpannerCG](digests/2026/12/2026-12-19.md#spannercg-code-graph) | 2026-12-19 |
+| [Rattle verified parserの3 bugs](digests/2026/12/2026-12-19.md#rattle-verified-parser-bugs) | 2026-12-19 |
+| [GitLab post-quantum SSH](digests/2026/12/2026-12-19.md#gitlab-post-quantum-ssh) | 2026-12-18 |
+
 [2026-12-18号](digests/2026/12/2026-12-18.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |
