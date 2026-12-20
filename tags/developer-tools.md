@@ -604,3 +604,9 @@
 | 2026-12-19 | [SpannerCG](../digests/2026/12/2026-12-19.md#spannercg-code-graph) | 2026-12-19 |
 | 2026-12-19 | [Rattle verified parserの3 bugs](../digests/2026/12/2026-12-19.md#rattle-verified-parser-bugs) | 2026-12-19 |
 | 2026-12-19 | [GitLab post-quantum SSH](../digests/2026/12/2026-12-19.md#gitlab-post-quantum-ssh) | 2026-12-18 |
+
+## 2026-12-20
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-20 | [TypeScript Content Mappers](../digests/2026/12/2026-12-20.md#typescript-content-mappers) | 2026-12-11 |

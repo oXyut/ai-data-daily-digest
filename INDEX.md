@@ -6,6 +6,15 @@
 
 ### December
 
+[2026-12-20号](digests/2026/12/2026-12-20.md) — AIニュース0件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [Mpox監視dataの国単位交絡](digests/2026/12/2026-12-20.md#mpox-country-confounding) | 2026-12-20 |
+| [ブドウ灌漑支援の独立農園検証](digests/2026/12/2026-12-20.md#vineyard-irrigation-pls) | 2026-12-20 |
+| [TypeScript Content Mappers](digests/2026/12/2026-12-20.md#typescript-content-mappers) | 2026-12-11 |
+| [AMD Venice SoCのNUMA実測](digests/2026/12/2026-12-20.md#amd-venice-soc-numa) | 2026-12-20 |
+
 [2026-12-19号](digests/2026/12/2026-12-19.md) — AIニュース1件、事業向け0件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |

@@ -622,3 +622,10 @@
 | 2026-12-18 | [GPT-Live-1.2](../digests/2026/12/2026-12-18.md#gpt-live-1-2) | 2026-12-18 |
 | 2026-12-18 | [Gemini Helium](../digests/2026/12/2026-12-18.md#gemini-helium) | 2026-12-18 |
 | 2026-12-18 | [agent-mediated researchの監督測定](../digests/2026/12/2026-12-18.md#codex-human-oversight) | 2026-12-18 |
+
+## 2026-12-20
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-20 | [Mpox監視dataの国単位交絡](../digests/2026/12/2026-12-20.md#mpox-country-confounding) | 2026-12-20 |
+| 2026-12-20 | [ブドウ灌漑支援の独立農園検証](../digests/2026/12/2026-12-20.md#vineyard-irrigation-pls) | 2026-12-20 |
