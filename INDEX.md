@@ -6,6 +6,16 @@
 
 ### December
 
+[2026-12-21号](digests/2026/12/2026-12-21.md) — AIニュース1件、事業向け1件、最近の話題のIT記事3件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [OpenAI Voyager／GPT-Ada](digests/2026/12/2026-12-21.md#openai-voyager-gpt-ada) | 2026-12-21 |
+| [AI生成情報と従業員の創造性](digests/2026/12/2026-12-21.md#ai-information-employee-creativity) | 2026-12-21 |
+| [xlwings Studio](digests/2026/12/2026-12-21.md#xlwings-studio-vba-successor) | 2026-12-18 |
+| [yubikey-agentのpost-quantum SSH](digests/2026/12/2026-12-21.md#yubikey-agent-pqc) | 2026-12-21 |
+| [Servoのfocus() spec修正](digests/2026/12/2026-12-21.md#servo-focus-spec-performance) | 2026-12-21 |
+
 [2026-12-20号](digests/2026/12/2026-12-20.md) — AIニュース0件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |
