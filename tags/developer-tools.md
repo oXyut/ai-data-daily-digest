@@ -610,3 +610,12 @@
 | 掲載号 | トピック | 発表元の公開日 |
 | --- | --- | --- |
 | 2026-12-20 | [TypeScript Content Mappers](../digests/2026/12/2026-12-20.md#typescript-content-mappers) | 2026-12-11 |
+
+## 2026-12-21
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-21 | [OpenAI Voyager／GPT-Ada](../digests/2026/12/2026-12-21.md#openai-voyager-gpt-ada) | 2026-12-21 |
+| 2026-12-21 | [xlwings Studio](../digests/2026/12/2026-12-21.md#xlwings-studio-vba-successor) | 2026-12-18 |
+| 2026-12-21 | [yubikey-agentのpost-quantum SSH](../digests/2026/12/2026-12-21.md#yubikey-agent-pqc) | 2026-12-21 |
+| 2026-12-21 | [Servoのfocus() spec修正](../digests/2026/12/2026-12-21.md#servo-focus-spec-performance) | 2026-12-21 |
