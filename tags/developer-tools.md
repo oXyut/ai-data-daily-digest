@@ -619,3 +619,12 @@
 | 2026-12-21 | [xlwings Studio](../digests/2026/12/2026-12-21.md#xlwings-studio-vba-successor) | 2026-12-18 |
 | 2026-12-21 | [yubikey-agentのpost-quantum SSH](../digests/2026/12/2026-12-21.md#yubikey-agent-pqc) | 2026-12-21 |
 | 2026-12-21 | [Servoのfocus() spec修正](../digests/2026/12/2026-12-21.md#servo-focus-spec-performance) | 2026-12-21 |
+
+## 2026-12-22
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-22 | [Kimi K3.2 Flash](../digests/2026/12/2026-12-22.md#kimi-k32-flash) | 2026-12-22 |
+| 2026-12-22 | [OpenAI safety cases](../digests/2026/12/2026-12-22.md#openai-safety-cases) | 2026-12-22 |
+| 2026-12-22 | [Git 2.98](../digests/2026/12/2026-12-22.md#git-298) | 2026-12-21 |
+| 2026-12-22 | [LeaderboardCoup](../digests/2026/12/2026-12-22.md#leaderboardcoup-agent-skills) | 2026-12-21 |
