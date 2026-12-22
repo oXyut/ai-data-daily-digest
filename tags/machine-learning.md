@@ -635,3 +635,10 @@
 | 掲載号 | トピック | 発表元の公開日 |
 | --- | --- | --- |
 | 2026-12-21 | [AI生成情報と従業員の創造性](../digests/2026/12/2026-12-21.md#ai-information-employee-creativity) | 2026-12-21 |
+
+## 2026-12-22
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-22 | [融資riskのrule＋LLM＋human review](../digests/2026/12/2026-12-22.md#haicd-loan-risk) | 2026-12-22 |
+| 2026-12-22 | [casting表面検査](../digests/2026/12/2026-12-22.md#casting-efficientnet-inspection) | 2026-12-22 |
