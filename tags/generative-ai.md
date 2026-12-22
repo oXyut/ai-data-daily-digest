@@ -672,3 +672,11 @@
 | --- | --- | --- |
 | 2026-12-21 | [OpenAI Voyager／GPT-Ada](../digests/2026/12/2026-12-21.md#openai-voyager-gpt-ada) | 2026-12-21 |
 | 2026-12-21 | [AI生成情報と従業員の創造性](../digests/2026/12/2026-12-21.md#ai-information-employee-creativity) | 2026-12-21 |
+
+## 2026-12-22
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-22 | [Kimi K3.2 Flash](../digests/2026/12/2026-12-22.md#kimi-k32-flash) | 2026-12-22 |
+| 2026-12-22 | [ChatGPT for Financial Services](../digests/2026/12/2026-12-22.md#chatgpt-financial-services) | 2026-12-22 |
+| 2026-12-22 | [OpenAI safety cases](../digests/2026/12/2026-12-22.md#openai-safety-cases) | 2026-12-22 |
