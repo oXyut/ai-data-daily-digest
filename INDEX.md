@@ -6,6 +6,18 @@
 
 ### December
 
+[2026-12-22号](digests/2026/12/2026-12-22.md) — AIニュース3件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [Kimi K3.2 Flash](digests/2026/12/2026-12-22.md#kimi-k32-flash) | 2026-12-22 |
+| [ChatGPT for Financial Services](digests/2026/12/2026-12-22.md#chatgpt-financial-services) | 2026-12-22 |
+| [OpenAI safety cases](digests/2026/12/2026-12-22.md#openai-safety-cases) | 2026-12-22 |
+| [融資riskのrule＋LLM＋human review](digests/2026/12/2026-12-22.md#haicd-loan-risk) | 2026-12-22 |
+| [casting表面検査](digests/2026/12/2026-12-22.md#casting-efficientnet-inspection) | 2026-12-22 |
+| [Git 2.98](digests/2026/12/2026-12-22.md#git-298) | 2026-12-21 |
+| [LeaderboardCoup](digests/2026/12/2026-12-22.md#leaderboardcoup-agent-skills) | 2026-12-21 |
+
 [2026-12-21号](digests/2026/12/2026-12-21.md) — AIニュース1件、事業向け1件、最近の話題のIT記事3件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |
