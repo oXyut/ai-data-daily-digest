@@ -6,6 +6,17 @@
 
 ### December
 
+[2026-12-23号](digests/2026/12/2026-12-23.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [Coforge Lexicon](digests/2026/12/2026-12-23.md#coforge-lexicon) | 2026-12-23 |
+| [RACE：StyleGANの画風遷移](digests/2026/12/2026-12-23.md#race-stylegan-trajectories) | 2026-12-23 |
+| [Prosus：推薦枠の注文と純増の違い](digests/2026/12/2026-12-23.md#prosus-carousel-incrementality) | 2026-12-23 |
+| [自治体ごみ予測：未学習地域で検証](digests/2026/12/2026-12-23.md#municipal-waste-region-holdout) | 2026-12-23 |
+| [VectorWare：RustでGPU処理を最適化](digests/2026/12/2026-12-23.md#vectorware-rust-gpu) | 2026-12-23 |
+| [Baseten：選択型モデルの推論設計](digests/2026/12/2026-12-23.md#baseten-decision-model-serving) | 2026-12-23 |
+
 [2026-12-22号](digests/2026/12/2026-12-22.md) — AIニュース3件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |

@@ -642,3 +642,12 @@
 | --- | --- | --- |
 | 2026-12-22 | [融資riskのrule＋LLM＋human review](../digests/2026/12/2026-12-22.md#haicd-loan-risk) | 2026-12-22 |
 | 2026-12-22 | [casting表面検査](../digests/2026/12/2026-12-22.md#casting-efficientnet-inspection) | 2026-12-22 |
+
+## 2026-12-23
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-23 | [RACE：StyleGANの画風遷移](../digests/2026/12/2026-12-23.md#race-stylegan-trajectories) | 2026-12-23 |
+| 2026-12-23 | [Prosus：推薦枠の注文と純増の違い](../digests/2026/12/2026-12-23.md#prosus-carousel-incrementality) | 2026-12-23 |
+| 2026-12-23 | [自治体ごみ予測：未学習地域で検証](../digests/2026/12/2026-12-23.md#municipal-waste-region-holdout) | 2026-12-23 |
+| 2026-12-23 | [Baseten：選択型モデルの推論設計](../digests/2026/12/2026-12-23.md#baseten-decision-model-serving) | 2026-12-23 |

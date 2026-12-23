@@ -618,3 +618,10 @@
 | 2026-12-22 | [ChatGPT for Financial Services](../digests/2026/12/2026-12-22.md#chatgpt-financial-services) | 2026-12-22 |
 | 2026-12-22 | [融資riskのrule＋LLM＋human review](../digests/2026/12/2026-12-22.md#haicd-loan-risk) | 2026-12-22 |
 | 2026-12-22 | [casting表面検査](../digests/2026/12/2026-12-22.md#casting-efficientnet-inspection) | 2026-12-22 |
+
+## 2026-12-23
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-23 | [Prosus：推薦枠の注文と純増の違い](../digests/2026/12/2026-12-23.md#prosus-carousel-incrementality) | 2026-12-23 |
+| 2026-12-23 | [自治体ごみ予測：未学習地域で検証](../digests/2026/12/2026-12-23.md#municipal-waste-region-holdout) | 2026-12-23 |

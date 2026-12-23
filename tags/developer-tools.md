@@ -628,3 +628,10 @@
 | 2026-12-22 | [OpenAI safety cases](../digests/2026/12/2026-12-22.md#openai-safety-cases) | 2026-12-22 |
 | 2026-12-22 | [Git 2.98](../digests/2026/12/2026-12-22.md#git-298) | 2026-12-21 |
 | 2026-12-22 | [LeaderboardCoup](../digests/2026/12/2026-12-22.md#leaderboardcoup-agent-skills) | 2026-12-21 |
+
+## 2026-12-23
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-23 | [VectorWare：RustでGPU処理を最適化](../digests/2026/12/2026-12-23.md#vectorware-rust-gpu) | 2026-12-23 |
+| 2026-12-23 | [Baseten：選択型モデルの推論設計](../digests/2026/12/2026-12-23.md#baseten-decision-model-serving) | 2026-12-23 |
