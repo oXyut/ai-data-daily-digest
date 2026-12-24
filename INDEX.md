@@ -6,6 +6,17 @@
 
 ### December
 
+[2026-12-24号](digests/2026/12/2026-12-24.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [Tencent Hy4.1 flash](digests/2026/12/2026-12-24.md#tencent-hy41-flash) | 2026-12-24 |
+| [OpenAI Sound：ChatGPT・Codexで音を生成](digests/2026/12/2026-12-24.md#openai-sound-generation) | 2026-12-24 |
+| [生産計画：納期遅れの裾を抑える](digests/2026/12/2026-12-24.md#flow-shop-tardiness-cvar) | 2026-12-24 |
+| [変圧器保全：予測時点で使える情報を区別](digests/2026/12/2026-12-24.md#transformer-dga-forecast-leakage) | 2026-12-24 |
+| [E2B：FirecrackerとgVisorの比較](digests/2026/12/2026-12-24.md#e2b-firecracker-gvisor) | 2026-12-17 |
+| [TinyRink：iPhoneでパック追跡と得点判定](digests/2026/12/2026-12-24.md#tinyrink-camera-tracking) | 2026-12-23 |
+
 [2026-12-23号](digests/2026/12/2026-12-23.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |

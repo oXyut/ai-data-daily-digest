@@ -651,3 +651,12 @@
 | 2026-12-23 | [Prosus：推薦枠の注文と純増の違い](../digests/2026/12/2026-12-23.md#prosus-carousel-incrementality) | 2026-12-23 |
 | 2026-12-23 | [自治体ごみ予測：未学習地域で検証](../digests/2026/12/2026-12-23.md#municipal-waste-region-holdout) | 2026-12-23 |
 | 2026-12-23 | [Baseten：選択型モデルの推論設計](../digests/2026/12/2026-12-23.md#baseten-decision-model-serving) | 2026-12-23 |
+
+## 2026-12-24
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-24 | [Tencent Hy4.1 flash](../digests/2026/12/2026-12-24.md#tencent-hy41-flash) | 2026-12-24 |
+| 2026-12-24 | [生産計画：納期遅れの裾を抑える](../digests/2026/12/2026-12-24.md#flow-shop-tardiness-cvar) | 2026-12-24 |
+| 2026-12-24 | [変圧器保全：予測時点で使える情報を区別](../digests/2026/12/2026-12-24.md#transformer-dga-forecast-leakage) | 2026-12-24 |
+| 2026-12-24 | [TinyRink：iPhoneでパック追跡と得点判定](../digests/2026/12/2026-12-24.md#tinyrink-camera-tracking) | 2026-12-23 |

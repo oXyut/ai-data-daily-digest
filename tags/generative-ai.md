@@ -688,3 +688,10 @@
 | 2026-12-23 | [Coforge Lexicon](../digests/2026/12/2026-12-23.md#coforge-lexicon) | 2026-12-23 |
 | 2026-12-23 | [RACE：StyleGANの画風遷移](../digests/2026/12/2026-12-23.md#race-stylegan-trajectories) | 2026-12-23 |
 | 2026-12-23 | [Prosus：推薦枠の注文と純増の違い](../digests/2026/12/2026-12-23.md#prosus-carousel-incrementality) | 2026-12-23 |
+
+## 2026-12-24
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-24 | [Tencent Hy4.1 flash](../digests/2026/12/2026-12-24.md#tencent-hy41-flash) | 2026-12-24 |
+| 2026-12-24 | [OpenAI Sound：ChatGPT・Codexで音を生成](../digests/2026/12/2026-12-24.md#openai-sound-generation) | 2026-12-24 |

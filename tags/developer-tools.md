@@ -635,3 +635,11 @@
 | --- | --- | --- |
 | 2026-12-23 | [VectorWare：RustでGPU処理を最適化](../digests/2026/12/2026-12-23.md#vectorware-rust-gpu) | 2026-12-23 |
 | 2026-12-23 | [Baseten：選択型モデルの推論設計](../digests/2026/12/2026-12-23.md#baseten-decision-model-serving) | 2026-12-23 |
+
+## 2026-12-24
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-24 | [OpenAI Sound：ChatGPT・Codexで音を生成](../digests/2026/12/2026-12-24.md#openai-sound-generation) | 2026-12-24 |
+| 2026-12-24 | [E2B：FirecrackerとgVisorの比較](../digests/2026/12/2026-12-24.md#e2b-firecracker-gvisor) | 2026-12-17 |
+| 2026-12-24 | [TinyRink：iPhoneでパック追跡と得点判定](../digests/2026/12/2026-12-24.md#tinyrink-camera-tracking) | 2026-12-23 |
