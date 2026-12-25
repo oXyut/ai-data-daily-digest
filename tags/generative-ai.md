@@ -695,3 +695,10 @@
 | --- | --- | --- |
 | 2026-12-24 | [Tencent Hy4.1 flash](../digests/2026/12/2026-12-24.md#tencent-hy41-flash) | 2026-12-24 |
 | 2026-12-24 | [OpenAI Sound：ChatGPT・Codexで音を生成](../digests/2026/12/2026-12-24.md#openai-sound-generation) | 2026-12-24 |
+
+## 2026-12-25
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-25 | [vLLM 0.36.0：推論ランタイムの対応範囲を拡大](../digests/2026/12/2026-12-25.md#vllm-036-inference) | 2026-12-25 |
+| 2026-12-25 | [Stella Agent：Office文書作成を一つの画面に](../digests/2026/12/2026-12-25.md#stella-agent-office) | 2026-12-25 |

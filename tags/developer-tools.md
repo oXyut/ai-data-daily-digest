@@ -643,3 +643,11 @@
 | 2026-12-24 | [OpenAI Sound：ChatGPT・Codexで音を生成](../digests/2026/12/2026-12-24.md#openai-sound-generation) | 2026-12-24 |
 | 2026-12-24 | [E2B：FirecrackerとgVisorの比較](../digests/2026/12/2026-12-24.md#e2b-firecracker-gvisor) | 2026-12-17 |
 | 2026-12-24 | [TinyRink：iPhoneでパック追跡と得点判定](../digests/2026/12/2026-12-24.md#tinyrink-camera-tracking) | 2026-12-23 |
+
+## 2026-12-25
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-25 | [vLLM 0.36.0：推論ランタイムの対応範囲を拡大](../digests/2026/12/2026-12-25.md#vllm-036-inference) | 2026-12-25 |
+| 2026-12-25 | [airCloset：PRごとに検証用DBを分離](../digests/2026/12/2026-12-25.md#aircloset-tidb-pr-databases) | 2026-12-25 |
+| 2026-12-25 | [Natalie：RubyコンパイラをRustに移した結果](../digests/2026/12/2026-12-25.md#natalie-ruby-rust-compiler) | 2026-12-25 |

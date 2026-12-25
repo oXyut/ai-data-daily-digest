@@ -6,6 +6,17 @@
 
 ### December
 
+[2026-12-25号](digests/2026/12/2026-12-25.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [vLLM 0.36.0：推論ランタイムの対応範囲を拡大](digests/2026/12/2026-12-25.md#vllm-036-inference) | 2026-12-25 |
+| [Stella Agent：Office文書作成を一つの画面に](digests/2026/12/2026-12-25.md#stella-agent-office) | 2026-12-25 |
+| [信用組合：審査枠に合わせて流動性監視モデルを評価](digests/2026/12/2026-12-25.md#credit-union-liquidity-review-capacity) | 2026-12-25 |
+| [鉄道の荷物リレー：報酬と参加条件から成立余地を評価](digests/2026/12/2026-12-25.md#rail-crowdshipping-locker-feasibility) | 2026-12-25 |
+| [airCloset：PRごとに検証用DBを分離](digests/2026/12/2026-12-25.md#aircloset-tidb-pr-databases) | 2026-12-25 |
+| [Natalie：RubyコンパイラをRustに移した結果](digests/2026/12/2026-12-25.md#natalie-ruby-rust-compiler) | 2026-12-25 |
+
 [2026-12-24号](digests/2026/12/2026-12-24.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |
