@@ -250,3 +250,40 @@
 | 掲載号 | トピック | 発表元の公開日 |
 | --- | --- | --- |
 | 2026-11-27 | [workload-aware lakehouse maintenanceの階層型強化学習](../digests/2026/11/2026-11-27.md#lakehouse-maintenance-hierarchical-rl) | 2026-11-27 |
+
+
+## 2026-12-01
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-01 | [Linux cgroupのTCP throttling調査](../digests/2026/12/2026-12-01.md#linux-cgroup-tcp-throttling) | 2026-11-25 |
+
+## 2026-12-18
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-18 | [Looker×ChatGPT Work](../digests/2026/12/2026-12-18.md#looker-chatgpt-data-agent) | 2026-12-18 |
+
+## 2026-12-19
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-19 | [SpannerCG](../digests/2026/12/2026-12-19.md#spannercg-code-graph) | 2026-12-19 |
+
+## 2026-12-23
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-23 | [Coforge Lexicon](../digests/2026/12/2026-12-23.md#coforge-lexicon) | 2026-12-23 |
+
+## 2026-12-24
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-24 | [変圧器保全：予測時点で使える情報を区別](../digests/2026/12/2026-12-24.md#transformer-dga-forecast-leakage) | 2026-12-24 |
+
+## 2026-12-25
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-25 | [airCloset：PRごとに検証用DBを分離](../digests/2026/12/2026-12-25.md#aircloset-tidb-pr-databases) | 2026-12-25 |
