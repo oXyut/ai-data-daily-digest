@@ -651,3 +651,11 @@
 | 2026-12-25 | [vLLM 0.36.0：推論ランタイムの対応範囲を拡大](../digests/2026/12/2026-12-25.md#vllm-036-inference) | 2026-12-25 |
 | 2026-12-25 | [airCloset：PRごとに検証用DBを分離](../digests/2026/12/2026-12-25.md#aircloset-tidb-pr-databases) | 2026-12-25 |
 | 2026-12-25 | [Natalie：RubyコンパイラをRustに移した結果](../digests/2026/12/2026-12-25.md#natalie-ruby-rust-compiler) | 2026-12-25 |
+
+## 2026-12-26
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-26 | [Qwen Code 0.32.0：サーバーでのスキル読み込みを変更](../digests/2026/12/2026-12-26.md#qwen-code-032) | 2026-12-26 |
+| 2026-12-26 | [LobeHub 2.3.12：Next.jsからHonoに切り替え](../digests/2026/12/2026-12-26.md#lobehub-hono-2312) | 2026-12-26 |
+| 2026-12-26 | [MyVision：CI・デプロイ・E2Eを工程別に短縮](../digests/2026/12/2026-12-26.md#myvision-ci-cd-runtime) | 2026-12-25 |
