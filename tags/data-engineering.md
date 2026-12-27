@@ -287,3 +287,10 @@
 | 掲載号 | トピック | 発表元の公開日 |
 | --- | --- | --- |
 | 2026-12-25 | [airCloset：PRごとに検証用DBを分離](../digests/2026/12/2026-12-25.md#aircloset-tidb-pr-databases) | 2026-12-25 |
+
+## 2026-12-27
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-27 | [JSON Huang：JSONの文字列判定をGPUで並列化](../digests/2026/12/2026-12-27.md#json-huang-gpu-prefix-scan) | 2026-12-27 |
+| 2026-12-27 | [MIXI：モンストのMariaDBをAuroraへ4回に分けて移行](../digests/2026/12/2026-12-27.md#mixi-monst-aurora-migration) | 2026-12-25 |

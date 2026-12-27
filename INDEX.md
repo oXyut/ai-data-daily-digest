@@ -6,6 +6,17 @@
 
 ### December
 
+[2026-12-27号](digests/2026/12/2026-12-27.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [Vercel AI SDK 7.1.21：動的ツール入力のストリーム再開を修正](digests/2026/12/2026-12-27.md#vercel-ai-sdk-7121) | 2026-12-27 |
+| [Langfuse 3.227.3：S3接続の切断対策をv3に反映](digests/2026/12/2026-12-27.md#langfuse-v3-s3-idle) | 2026-12-27 |
+| [灌漑の地下水位予測：水位そのものではなく直近からの変化を予測](digests/2026/12/2026-12-27.md#groundwater-residual-forecast) | 2026-12-27 |
+| [軸受保全：故障診断で学んだ特徴を残存寿命の推定に転用](digests/2026/12/2026-12-27.md#bearing-rul-diagnostic-transfer) | 2026-12-27 |
+| [JSON Huang：JSONの文字列判定をGPUで並列化](digests/2026/12/2026-12-27.md#json-huang-gpu-prefix-scan) | 2026-12-27 |
+| [MIXI：モンストのMariaDBをAuroraへ4回に分けて移行](digests/2026/12/2026-12-27.md#mixi-monst-aurora-migration) | 2026-12-25 |
+
 [2026-12-26号](digests/2026/12/2026-12-26.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |
