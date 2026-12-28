@@ -668,3 +668,11 @@
 | 2026-12-27 | [Langfuse 3.227.3：S3接続の切断対策をv3に反映](../digests/2026/12/2026-12-27.md#langfuse-v3-s3-idle) | 2026-12-27 |
 | 2026-12-27 | [JSON Huang：JSONの文字列判定をGPUで並列化](../digests/2026/12/2026-12-27.md#json-huang-gpu-prefix-scan) | 2026-12-27 |
 | 2026-12-27 | [MIXI：モンストのMariaDBをAuroraへ4回に分けて移行](../digests/2026/12/2026-12-27.md#mixi-monst-aurora-migration) | 2026-12-25 |
+
+## 2026-12-28
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-28 | [OpenClaw：Codex会話の復旧と端末間ファイル保持を改善](../digests/2026/12/2026-12-28.md#openclaw-20261222-recovery) | 2026-12-28 |
+| 2026-12-28 | [Asahi Linux：96kHzの音声不具合とM3仮想化の対応状況](../digests/2026/12/2026-12-28.md#asahi-linux-74-mainline) | 2026-12-27 |
+| 2026-12-28 | [自作IME：日本語変換支援をmacOS上で完全オフライン化](../digests/2026/12/2026-12-28.md#voluntas-offline-macos-ime) | 2026-12-28 |
