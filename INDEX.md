@@ -6,6 +6,17 @@
 
 ### December
 
+[2026-12-29号](digests/2026/12/2026-12-29.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [Sand AI：映像と音声を同時生成するMAGI-2のベース重みを公開](digests/2026/12/2026-12-29.md#sand-magi2-base-weights) | 2026-12-29 |
+| [Pydantic AI 2.85.0：MCPサーバーのスキルを必要時に読み込む](digests/2026/12/2026-12-29.md#pydantic-ai-285-deferred-mcp) | 2026-12-29 |
+| [EV充電設備：同じサービス水準で比べるとコスト差が縮小](digests/2026/12/2026-12-29.md#ev-charging-equal-service-cost) | 2026-12-29 |
+| [ボラティリティ予測：精度が上がっても費用控除後の価値は別](digests/2026/12/2026-12-29.md#volatility-forecast-economic-value) | 2026-12-29 |
+| [pstack検証：テストを先に書く割合とバグ検出力を別々に測る](digests/2026/12/2026-12-29.md#pstack-test-first-quality) | 2026-12-26 |
+| [Marlin：反復型モデルで中間情報をKVメモリに引き継ぐ](digests/2026/12/2026-12-29.md#marlin-recurrent-kv) | 2026-12-23 |
+
 [2026-12-28号](digests/2026/12/2026-12-28.md) — AIニュース3件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |

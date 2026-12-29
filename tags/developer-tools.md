@@ -676,3 +676,10 @@
 | 2026-12-28 | [OpenClaw：Codex会話の復旧と端末間ファイル保持を改善](../digests/2026/12/2026-12-28.md#openclaw-20261222-recovery) | 2026-12-28 |
 | 2026-12-28 | [Asahi Linux：96kHzの音声不具合とM3仮想化の対応状況](../digests/2026/12/2026-12-28.md#asahi-linux-74-mainline) | 2026-12-27 |
 | 2026-12-28 | [自作IME：日本語変換支援をmacOS上で完全オフライン化](../digests/2026/12/2026-12-28.md#voluntas-offline-macos-ime) | 2026-12-28 |
+
+## 2026-12-29
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-29 | [Pydantic AI 2.85.0：MCPサーバーのスキルを必要時に読み込む](../digests/2026/12/2026-12-29.md#pydantic-ai-285-deferred-mcp) | 2026-12-29 |
+| 2026-12-29 | [pstack検証：テストを先に書く割合とバグ検出力を別々に測る](../digests/2026/12/2026-12-29.md#pstack-test-first-quality) | 2026-12-26 |
