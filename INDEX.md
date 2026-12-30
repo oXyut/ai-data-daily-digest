@@ -6,6 +6,17 @@
 
 ### December
 
+[2026-12-30号](digests/2026/12/2026-12-30.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [Qwen-Image-3.5：参照画像10枚と透過出力を使った画像生成・編集](digests/2026/12/2026-12-30.md#qwen-image-35-editing) | 2026-12-30 |
+| [MiniCPM-o 5.5：音声・映像の対話中にツールを使えるモデルの重みを公開](digests/2026/12/2026-12-30.md#minicpm-o-55-full-duplex) | 2026-12-30 |
+| [工場の月次電力予測：複合モデルを単純な予測と時系列で比較](digests/2026/12/2026-12-30.md#industrial-electricity-rolling-origin) | 2026-12-30 |
+| [Text-to-OR：文書の出典から最適化モデルの制約・入力値を追跡](digests/2026/12/2026-12-30.md#text-to-or-traceable-inputs) | 2026-12-30 |
+| [CyberAgent：AI実装のレビュー観点を規約・自動検査・動作確認に移す](digests/2026/12/2026-12-30.md#cyberagent-ai-review-redesign) | 2026-12-15 |
+| [Haskellの遅延評価：ghc-visで未評価の式と共有を可視化](digests/2026/12/2026-12-30.md#haskell-laziness-ghc-vis) | 2026-12-29 |
+
 [2026-12-29号](digests/2026/12/2026-12-29.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |
