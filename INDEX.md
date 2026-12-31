@@ -6,6 +6,17 @@
 
 ### December
 
+[2026-12-31号](digests/2026/12/2026-12-31.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [Qwen-Audio-4：リアルタイム対話・音声認識・音声合成を用途別に提供](digests/2026/12/2026-12-31.md#qwen-audio-4-series) | 2026-12-31 |
+| [Archestra：コーディングエージェント実行基盤にモデルプールを追加](digests/2026/12/2026-12-31.md#archestra-runtime-model-pools) | 2026-12-31 |
+| [小麦の調達：価格予測の精度だけでなく在庫不足時のコストを評価](digests/2026/12/2026-12-31.md#wheat-procurement-tail-risk) | 2026-12-31 |
+| [供給網リスク：仕入先と販売先の集中度を分けて見る](digests/2026/12/2026-12-31.md#supplier-customer-concentration) | 2026-12-31 |
+| [図解でたどるLLM：トークンから次のトークンの予測まで](digests/2026/12/2026-12-31.md#huang-visual-llm-transformers) | 2026-12-29 |
+| [Lambda MicroVMs：初回の自動再開で出た502を記録して切り分ける](digests/2026/12/2026-12-31.md#lambda-microvm-first-resume) | 2026-12-30 |
+
 [2026-12-30号](digests/2026/12/2026-12-30.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
 
 | トピック | 発表元の公開日 |

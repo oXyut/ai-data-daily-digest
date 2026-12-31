@@ -690,3 +690,10 @@
 | --- | --- | --- |
 | 2026-12-30 | [CyberAgent：AI実装のレビュー観点を規約・自動検査・動作確認に移す](../digests/2026/12/2026-12-30.md#cyberagent-ai-review-redesign) | 2026-12-15 |
 | 2026-12-30 | [Haskellの遅延評価：ghc-visで未評価の式と共有を可視化](../digests/2026/12/2026-12-30.md#haskell-laziness-ghc-vis) | 2026-12-29 |
+
+## 2026-12-31
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2026-12-31 | [Archestra：コーディングエージェント実行基盤にモデルプールを追加](../digests/2026/12/2026-12-31.md#archestra-runtime-model-pools) | 2026-12-31 |
+| 2026-12-31 | [Lambda MicroVMs：初回の自動再開で出た502を記録して切り分ける](../digests/2026/12/2026-12-31.md#lambda-microvm-first-resume) | 2026-12-30 |
