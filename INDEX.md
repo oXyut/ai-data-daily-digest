@@ -2,6 +2,21 @@
 
 掲載済みダイジェストの総合インデックスです。重複防止のため、日次更新時には既存のダイジェストとこのインデックスを確認します。
 
+## 2027
+
+### January
+
+[2027-01-01号](digests/2027/01/2027-01-01.md) — AIニュース2件、事業向け2件、最近の話題のIT記事2件。話題記事枠のみ公開日例外。
+
+| トピック | 発表元の公開日 |
+| --- | --- |
+| [River-1-Base：疎な大規模MoEの事前学習済み重みを公開](digests/2027/01/2027-01-01.md#river-1-base-weights) | 2027-01-01 |
+| [OpenClaw 2027.1.1-beta.1：会話を分岐しても履歴を複製しない実験機能](digests/2027/01/2027-01-01.md#openclaw-2027-1-1-transcript-v2) | 2027-01-01 |
+| [搬送設備の設計最適化：代理モデルを全列挙と比較](digests/2027/01/2027-01-01.md#conveyor-pareto-exact-benchmark) | 2027-01-01 |
+| [越境ECの通関：荷物が減っても処理待ちが伸びる条件を分析](digests/2027/01/2027-01-01.md#cross-border-ecommerce-clearance-capacity) | 2027-01-01 |
+| [ローカル開発：サブドメイン付きlocalhostで複数ホストを試す](digests/2027/01/2027-01-01.md#localhost-automatic-subdomains) | 2027-01-01 |
+| [AWSのALB・NLB：基本設計と詳細設計の判断を分ける](digests/2027/01/2027-01-01.md#aws-alb-nlb-design-guide) | 2026-12-19 |
+
 ## 2026
 
 ### December

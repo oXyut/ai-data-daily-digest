@@ -697,3 +697,11 @@
 | --- | --- | --- |
 | 2026-12-31 | [Archestra：コーディングエージェント実行基盤にモデルプールを追加](../digests/2026/12/2026-12-31.md#archestra-runtime-model-pools) | 2026-12-31 |
 | 2026-12-31 | [Lambda MicroVMs：初回の自動再開で出た502を記録して切り分ける](../digests/2026/12/2026-12-31.md#lambda-microvm-first-resume) | 2026-12-30 |
+
+## 2027-01-01
+
+| 掲載号 | トピック | 発表元の公開日 |
+| --- | --- | --- |
+| 2027-01-01 | [OpenClaw 2027.1.1-beta.1：会話を分岐しても履歴を複製しない実験機能](../digests/2027/01/2027-01-01.md#openclaw-2027-1-1-transcript-v2) | 2027-01-01 |
+| 2027-01-01 | [ローカル開発：サブドメイン付きlocalhostで複数ホストを試す](../digests/2027/01/2027-01-01.md#localhost-automatic-subdomains) | 2027-01-01 |
+| 2027-01-01 | [AWSのALB・NLB：基本設計と詳細設計の判断を分ける](../digests/2027/01/2027-01-01.md#aws-alb-nlb-design-guide) | 2026-12-19 |
